@@ -20,22 +20,12 @@ namespace Chinnaphat_8272_L005.Controllers
             _env = env;
         }
 
-        // ============================================================
-        // DASHBOARD (Sales & Rental Staff)
-        // ============================================================
+        // Keep the old dashboard URL working by sending sales staff directly
+        // to the POS page. The dashboard itself has been removed.
         [HttpGet]
-        public async Task<IActionResult> Index()
+        public IActionResult Index()
         {
-            ViewData["Title"] = "แดชบอร์ดฝ่ายซื้อ-เช่าอุปกรณ์";
-            await EnsureSalesStaffRoleAndProductsAsync();
-
-            var products = await _db.Products.Include(p => p.Category).ToListAsync();
-            ViewBag.TotalProducts = products.Count;
-            ViewBag.SaleProductsCount = products.Count(p => p.ProductType == "SALE");
-            ViewBag.RentProductsCount = products.Count(p => p.ProductType == "RENT");
-            ViewBag.LowStockCount = products.Count(p => p.StockQty <= 5);
-
-            return View(products);
+            return RedirectToAction(nameof(Sales));
         }
 
         // ============================================================

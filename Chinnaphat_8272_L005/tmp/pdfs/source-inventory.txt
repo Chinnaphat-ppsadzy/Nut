@@ -1,0 +1,782 @@
+FILE C:\Users\ppsadzy\Desktop\8272 chinnaphat supsombat\Nut\Chinnaphat_8272_L005\tmp\pdfs\source-final-report.docx SHA256 5352fb52488689e8c2534535927248c809e4ab788991c661c416ec5177195726
+paragraphs=660 tables=89 sections=3 images=22
+SECTION 0 size=7560310,10692130 margins=915670,938530,914400,885825 orientation=PORTRAIT (0)
+SECTION 1 size=7560310,10692130 margins=916305,1005840,914400,1185545 orientation=PORTRAIT (0)
+SECTION 2 size=7560310,10692130 margins=916305,603885,914400,914400 orientation=PORTRAIT (0)
+P2 [Normal] เอกสารนำเสนอโปรเจค
+P3 [Normal] เรื่อง ระบบจองคิวสนามแบดมินตันออนไลน์ พร้อมบริการซื้อและเช่าอุปกรณ์
+P5 [Normal] จัดทำโดย
+P6 [Normal] 67178272 ชินภัทร ทรัพย์สมบัติ
+P8 [Normal] เสนอ อาจารย์ ณัฐพล พุทธจรรยาวงศ
+P11 [Normal] รายงานฉบับนี้เป็นส่วนหนึ่งของการศึกษา วิชา CSI402 การเชื่อมต่อโปรแกรมส่วนหน้ากับโปรแกรมส่วนหลัง ภาคเรียนที่ 1 ปีการศึกษา 2569 มหาวิทยาลัยศรีปทุม กรุงเทพมหานคร
+P12 [Normal] 1. ความต้องการของผู้ใช้ (Requirement)
+P13 [Heading 1] 1.1 ภาพรวมของระบบ
+P14 [Normal] ระบบจองคิวสนามแบดมินตันออนไลน์พร้อมบริการซือและเช่าอุปกรณ์ เป็นเว็บแอปพลิเคชันสําหรับ จัดการงานของสนามแบดมินตันตังแต่การดูตารางสนาม จองรอบเวลา ซือสินค้า เช่าอุปกรณ์ แจ้งชําระเงิน ตรวจรับอุปกรณ์ และติดตามผลการคืนเงิน ผู ้ใช้แต่ละฝ่ายทํางานผ่านหน้าเว็บตามบทบาทและข้อมูลเชือมโยง กันผ่านฐานข้อมูลกลาง ระบบทีพัฒนาในโปรเจกต์ใช้ชือ CourtBook Badminton Arena มีหน้าออนไลน์สําหรับลูกค้าและหน้า หลังบ้านสําหรับฝ่ายขาย พนักงานสนาม บัญชี และผู ้ดูแลระบบ ขอบเขตงานครอบคลุมการจองสนาม หน้า ร้าน POS การจัดการสต็อก การส่งมอบสินค้า การเช่าและคืนอุปกรณ์ การตรวจสลิป เอกสารรับเงิน ค่าปรับ และการคืนเงิน ระบบนีพัฒนาขึนเพือ 1. ให้ลูกค้าดูรอบสนามและส่งคําขอจองได้ด้วยตนเอง 2. รวมค่าเช่าสนาม ค่าสินค้า ค่าเช่าอุปกรณ์ และส่วนลดไว้ในรายการเดียว 3. ให้พนักงานแต่ละฝ่ายรับช่วงงานตามขันตอนและตรวจสอบสถานะได้ 4. เก็บหลักฐานการชําระ การรับคืน และการคืนเงินเพืออ้างอิงย้อนหลัง
+P15 [Normal] 1.2 บทบาทผู้ใช้และสิทธิ์การใช้งาน ระบบแบ่งผู้ใช้งานออกเป็น 5 บทบาท
+P16 [Normal] Guest (ผู้เยี่ยมชม) ผู้ใช้ที่ยังไม่ได้เข้าสู่ระบบ ดูหน้าแรกและหน้าโปรโมชั่นของร้านได้ สมัครสมาชิกหรือ เข้าสู่ระบบได้ แต่ยังสั่งอาหารไม่ได้ ถ้าสแกน QR Code ที่โต๊ะก่อนเข้าสู่ระบบ ระบบจะจำเลขโต๊ะไว้ และพา เข้าโต๊ะนั้นให้ทันทีหลังเข้าสู่ระบบ
+P17 [Normal] Customer (ลูกค้า) เมื่อเข้าสู่ระบบแล้ว สแกน QR Code หรือเลือกโต๊ะ เปิดโต๊ะโดยระบุจำนวนคนหรือ เข้าร่วมโต๊ะที่เพื่อนเปิดไว้ ดูเมนูแยกหมวดหมู่และค้นหาเมนู เพิ่มอาหารลงตะกร้า แก้ไขจำนวน เขียนหมาย เหตุ ยืนยันการสั่งอาหาร ติดตามสถานะออเดอร์ของทุกคนในโต๊ะ ยกเลิกออเดอร์ของตัวเองได้ระหว่างที่ครัวยัง ไม่เริ่มทำ (Pending) ดูประวัติการสั่ง และแก้ไขข้อมูลส่วนตัวได้
+P18 [Normal] Chef (พ่อครัว) ทำงานในหน้าจอครัว ดูออเดอร์ที่รอทำและกำลังทำ เรียงตามเวลาที่สั่ง อัปเดตสถานะ จาก Pending เป็น Cooking และ Served ยกเลิกออเดอร์หรือบางจานพร้อมระบุเหตุผล และปิดการขายเมนู ที่วัตถุดิบหมดได้ทันที
+P19 [Normal] Cashier (แคชเชียร์) ดูโต๊ะที่มียอดค้างชำระ เปิดบิลรวมทั้งโต๊ะ เลือกหรือเปลี่ยนโปรโมชั่น รับชำระด้วย เงินสด (คำนวณเงินทอน) บัตร หรือพร้อมเพย์ ลบรายการที่ลูกค้าไม่ต้องการออกจากบิล ออกใบเสร็จ คืนเงิน บิลที่ชำระแล้วพร้อมระบุเหตุผล และปิดโต๊ะ
+P20 [Normal] Admin (ผู้ดูแลระบบ) มีสิทธิ์สูงสุดในระบบ ดู Dashboard ภาพรวม (ยอดขายรายวัน เมนูขายดี บิล ล่าสุด) จัดการเมนูพร้อมรูปและสูตรวัตถุดิบ จัดการหมวดหมู่ สต็อกวัตถุดิบ โปรโมชั่น โต๊ะและ QR Code และจัดการบัญชีผู้ใช้ทั้งหมด กำหนดบทบาท (Role) และเปิดปิดการใช้งานบัญชี
+P21 [Heading 1] 1.3 ขอบเขตของระบบ
+P22 [Normal] ระบบ Sushi เลอะ รองรับระบบหลัก ดังนี้
+P23 [Normal] ระบบสมัครสมาชิกและเข้าสู่ระบบ พร้อมกำหนดสิทธิ์ตามบทบาท
+P24 [Normal] ระบบสั่งอาหารผ่าน QR Code ประจำโต๊ะ และระบบเปิดโต๊ะ / เข้าร่วมโต๊ะ
+P25 [Normal] ระบบแสดงเมนูแยกหมวดหมู่ ค้นหาเมนู และแสดงโปรโมชั่น
+P26 [Normal] ระบบตะกร้าอาหาร หมายเหตุรายจาน และการสั่งอาหาร
+P27 [Normal] ระบบติดตามสถานะออเดอร์ (Cart → Pending → Cooking → Served → Paid หรือ Cancelled / Refunded)
+P28 [Normal] ระบบหน้าจอครัว สำหรับรับออเดอร์ อัปเดตสถานะ และยกเลิกรายการ
+P29 [Normal] ระบบตัดสต็อกวัตถุดิบอัตโนมัติตามสูตรอาหาร และตรวจวัตถุดิบก่อนรับออเดอร์
+P30 [Normal] ระบบคิดเงินรวมทั้งโต๊ะ เลือกโปรโมชั่นที่คุ้มที่สุดอัตโนมัติ (1 โปรต่อบิล) รับชำระเงิน ออกใบเสร็จ และคืนเงิน
+P31 [Normal] ระบบจัดการเมนู หมวดหมู่ วัตถุดิบ โปรโมชั่น และโต๊ะ
+P32 [Normal] ระบบจัดการบัญชีผู้ใช้
+P33 [Normal] ระบบ Dashboard สรุปยอดขาย
+P34 [Normal] ระบบหลังบ้านที่มีการควบคุมสิทธิ์ (Role-Based Access Control)
+P35 [Normal] 2. Flowchart
+P36 [Heading 1] 2.1 Flowchart ตามบทบาทผู้ใช้ ขั้นตอนการทำงานของลูกค้า (Customer)
+P37 [Normal] ลูกค้าสแกน QR Code ที่โต๊ะ ถ้ายังไม่ได้เข้าสู่ระบบต้องสมัครสมาชิกหรือเข้าสู่ระบบก่อน จากนั้นเปิดโต๊ะหรือ เข้าร่วมโต๊ะ เลือกเมนูใส่ตะกร้า ยืนยันสั่งอาหาร ระบบตรวจวัตถุดิบก่อนส่งเข้าครัว ลูกค้าติดตามสถานะและ สั่งเพิ่มได้ แล้วชำระเงินที่เคาน์เตอร์
+P39 [Heading 1] ขั้นตอนการทำงานของพ่อครัว (Chef)
+P40 [Normal] พ่อครัวเห็นออเดอร์ที่รอทำเรียงตามเวลา ถ้าวัตถุดิบพอจะกดเริ่มทำและกดเสร็จ ระบบตัดสต็อกตามสูตร ถ้า วัตถุดิบไม่พอยกเลิกจานพร้อมเหตุผล และเลือกปิดขายเมนูนั้นได้
+P42 [Heading 1] ขั้นตอนการทำงานของแคชเชียร์ (Cashier)
+P43 [Normal] แคชเชียร์เลือกโต๊ะ เปิดบิลรวมที่ระบบเลือกโปรคุ้มที่สุดไว้ให้ ชำระได้เมื่อครัวเสิร์ฟครบทุกออเดอร์ ถ้าจ่ายเงิน สดต้องรับเงินไม่น้อยกว่ายอดสุทธิ แล้วระบบปิดโต๊ะและออกใบเสร็จ
+P45 [Heading 1] ขั้นตอนการทำงานของผู้ดูแลระบบ (Admin)
+P46 [Normal] Admin เข้าสู่ระบบแล้วเห็น Dashboard จากนั้นเลือกจัดการข้อมูลส่วนต่าง ๆ ระบบตรวจข้อมูลก่อนบันทึก ลงฐานข้อมูล
+P48 [Heading 2] 2.2 Flowchart แต่ละหน้า หน้าเข้าสู่ระบบ (Login)
+P49 [Normal] ผู้ใช้กรอก Email หรือเบอร์โทรและรหัสผ่าน ระบบตรวจข้อมูลกับตาราง users และตรวจว่าบัญชียังเปิดใช้ งาน แล้วจำว่าผู้ใช้คนนี้เข้าสู่ระบบแล้ว จากนั้นพาไปหน้าตามบทบาท
+P51 [Heading 1] หน้าสมัครสมาชิก (Register)
+P52 [Normal] ผู้ใช้กรอกข้อมูลส่วนตัว ระบบตรวจว่า Email ซ้ำหรือไม่ ถ้าไม่ซ้ำจะสร้างผู้ใช้ใหม่บทบาท Customer บันทึก ลงตาราง users แล้วพาไปหน้าเข้าสู่ระบบพร้อมข้อความสมัครสำเร็จ
+P54 [Heading 1] สแกน QR Code และเลือกจำนวนคน (Table / Guests)
+P55 [Normal] QR Code ของแต่ละโต๊ะคือ URL /Menu/Table/เลขโต๊ะ ระบบจำเลขโต๊ะไว้ ถ้าโต๊ะยังว่างให้เลือกจำนวนคน เพื่อเปิดโต๊ะ ถ้ามีคนนั่งแล้วแสดงข้อมูลโต๊ะและให้กดเข้าร่วม ระบบบันทึกว่าลูกค้าคนนี้อยู่ในโต๊ะนี้แล้ว
+P57 [Normal] หน้าเมนูอาหารและการเพิ่มลงตะกร้า (Menu / AddToCart) แสดงเมนูแยกหมวดหมู่และค้นหาได้ เมื่อกดเพิ่ม ระบบตรวจว่าเมนูยังเปิดขาย หาตะกร้า (Order สถานะ Cart) ของผู้ใช้ ถ้ายังไม่มีจะสร้างใหม่ ถ้ามีเมนูนั้นแล้วบวกจำนวน ถ้ายังไม่มีเพิ่มรายการใหม่โดยใช้ราคาจาก ฐานข้อมูล
+P59 [Normal] หน้าตะกร้า (Cart) แสดงรายการในตะกร้าและยอดรวม ลูกค้าปรับจำนวนด้วยปุ่ม + / − (สูงสุด 50 จาน ถ้าจำนวนเหลือ 0 จะ ลบรายการ) บันทึกหมายเหตุรายจาน หรือกดยืนยันสั่งอาหาร ทุกการแก้ไขบันทึกลงฐานข้อมูลทันที
+P61 [Normal] การยืนยันสั่งอาหาร (PlaceOrder) ระบบตรวจว่าลูกค้าเข้าร่วมโต๊ะแล้วและตะกร้ามีรายการ คำนวณวัตถุดิบที่ต้องใช้จากสูตรเทียบกับสต็อกที่ เหลือ ถ้าพอจะรวมราคาจากฐานข้อมูลแล้วเปลี่ยนสถานะ Cart เป็น Pending พร้อมใส่โต๊ะ เวลา และยอด รวม
+P63 [Heading 1] หน้าติดตามสถานะออเดอร์และยกเลิก (Status / Cancel)
+P64 [Normal] แสดงออเดอร์ของตัวเองและของทุกคนในโต๊ะ หน้านี้รีเฟรชเองทุก 10 วินาที ลูกค้ายกเลิกได้เฉพาะออเดอร์ ของตัวเองที่ยังเป็น Pending เท่านั้น
+P66 [Heading 1] หน้าจอครัว (Kitchen)
+P67 [Normal] แสดงออเดอร์ Pending และ Cooking เรียงตามเวลาที่สั่ง พ่อครัวกดเริ่มทำ (Pending 	 Cooking) กด เสร็จ (หักสต็อกตามสูตรแล้วเป็น Served) หรือยกเลิกจานพร้อมเหตุผลและเลือกปิดขายเมนูได้
+P69 [Normal] หน้าบิลและการชำระเงิน (Bill / Pay) รวมออเดอร์ค้างชำระของโต๊ะ คำนวณส่วนลดของทุกโปรแล้วเลือกโปรที่ลดได้มากที่สุด ชำระได้เมื่อทุกออ เดอร์เสิร์ฟแล้ว ถ้าจ่ายเงินสดต้องรับเงินพอ จากนั้นบันทึกสถานะ Paid เพิ่มจำนวนการใช้โปร ล้างโต๊ะ และ ออกใบเสร็จ
+P71 [Heading 1] การคืนเงิน (Refund)
+P72 [Normal] แคชเชียร์เปิดใบเสร็จและระบุเหตุผล ระบบค้นหาบิลที่ชำระแล้ว เปลี่ยนสถานะเป็น Refunded และบันทึก เวลาคืนเงิน
+P74 [Heading 1] หน้าเพิ่ม / แก้ไขเมนู (Admin)
+P75 [Normal] Admin กรอกข้อมูลเมนู รูปภาพ และสูตรวัตถุดิบ ระบบตรวจชื่อและราคา บันทึกรูปที่เป็นไฟล์ภาพขนาดไม่ เกิน 5 MB รวมสูตรโดยทิ้งแถวว่างและรวมวัตถุดิบที่ซ้ำ แล้วบันทึกลงตาราง menus และ menu_ingredients
+P77 [Heading 1] หน้าจัดการสต็อกวัตถุดิบ (Admin)
+P78 [Normal] Admin เติมสต็อก เพิ่มหรือแก้ไขวัตถุดิบ และลบวัตถุดิบที่ไม่ได้ใช้ในสูตรอาหาร หน้านี้กรองแสดงเฉพาะ วัตถุดิบที่ต่ำกว่าขั้นต่ำ (ใกล้หมด) ได้
+P80 [Heading 1] หน้าจัดการโปรโมชั่น (Admin)
+P81 [Normal] Admin กรอกข้อมูลโปรโมชั่น ระบบตรวจความถูกต้องก่อนบันทึกลงตาราง promotions
+P83 [Heading 1] หน้าจัดการผู้ใช้ (Admin)
+P84 [Normal] Admin เพิ่มผู้ใช้พร้อมกำหนด Role แก้ไขข้อมูล เปิดปิดบัญชี หรือลบผู้ใช้ ระบบไม่ให้ทำกับบัญชีของตัวเอง และไม่ให้ลบผู้ใช้ที่มีประวัติการสั่งอาหาร
+P86 [Heading 1] หน้า Dashboard (Admin)
+P87 [Normal] หน้าสรุปภาพรวมของร้าน แสดงยอดขายวันนี้ ยอดขายรายวัน เมนูขายดี โต๊ะที่เปิดอยู่ วัตถุดิบใกล้หมด โปรที่ ใช้บ่อย และบิลล่าสุด
+P89 [Normal] 3. แผนภาพการไหลของข้อมูล (Data Flow Diagram)
+P90 [Normal] แผนภาพการไหลของข้อมูลแสดงให้เห็นว่าข้อมูลเคลื่อนที่ระหว่างผู้ใช้ กระบวนการทำงาน และแหล่งเก็บ ข้อมูลอย่างไร ระบบมีผู้ใช้ภายนอก 4 กลุ่ม ได้แก่ ลูกค้า พ่อครัว แคชเชียร์ และ Admin DFD ระดับ 0 (Context Diagram)
+P92 [Normal] DFD ระดับ 1 แยกระบบออกเป็น 8 กระบวนการ ส่วนแรกเป็นการทำงานของลูกค้า (1.0–4.0) ส่วนที่สองเป็นการทำงาน ของพนักงาน (5.0–8.0) ตารางที่มีเส้นแนวตั้งด้านซ้ายสองเส้น และกล่องผู้ใช้ที่มีขีดเฉียงที่มุมล่างขวา คือตัว เดียวกันที่วาดซ้ำ เพื่อให้ทุกเส้นเป็นเส้นตรงและไม่ตัดกัน
+P93 [Normal] DFD ระดับ 1 ส่วนของลูกค้า (กระบวนการ 1.0–4.0)
+P95 [Heading 1] DFD ระดับ 1 ส่วนของพนักงาน (กระบวนการ 5.0–8.0)
+P97 [Heading 1] คำอธิบายกระบวนการ
+P98 [Normal] 1.0 สมัครสมาชิก / เข้าสู่ระบบ ลูกค้ากรอกข้อมูลสมัครสมาชิก ระบบตรวจว่า Email ซ้ำหรือไม่ แล้วบันทึกลงตาราง users ตอนเข้า
+P99 [Normal] สู่ระบบ ระบบตรวจ Email หรือเบอร์โทรกับรหัสผ่านจากตาราง users แล้วจำว่าผู้ใช้คนนี้เข้าสู่ระบบแล้ว
+P100 [Normal] 2.0 เปิดโต๊ะ / เข้าร่วมโต๊ะ รับเลขโต๊ะจาก QR Code และจำนวนคน แล้วดูว่าโต๊ะว่างหรือมีคนนั่งอยู่จากตาราง restaurant_tables ถ้า โต๊ะว่างจะบันทึกจำนวนคนและเวลาเปิดโต๊ะลงตาราง restaurant_tables ถ้ามีคนนั่งแล้วให้ลูกค้าเข้าร่วมโต๊ะ เดิม
+P101 [Normal] 3.0 จัดการตะกร้าและสั่งอาหาร อ่านชื่อเมนูและราคาจากตาราง menus แล้วเพิ่มหรือแก้รายการในตะกร้า ซึ่งเก็บในตาราง orders
+P102 [Normal] และตาราง orderitems ตอนกดยืนยันสั่ง ระบบอ่านสูตรอาหารจากตาราง menu_ingredients เทียบกับ วัตถุดิบที่เหลือในตาราง ingredients ถ้าพอจะส่งออเดอร์เข้าครัว
+P103 [Normal] 4.0 ติดตาม / ยกเลิกออเดอร์ อ่านออเดอร์ของลูกค้าและของคนในโต๊ะเดียวกันจากตาราง orders และตาราง orderitems มา
+P104 [Normal] แสดงสถานะ ถ้าลูกค้าขอยกเลิกและครัวยังไม่รับออเดอร์ ระบบจะเปลี่ยนออเดอร์ในตาราง orders เป็น ยกเลิกแล้ว
+P105 [Normal] 5.0 จัดการออเดอร์ในครัว พ่อครัวเปลี่ยนสถานะออเดอร์ในตาราง orders เมื่อทำเสร็จ ระบบอ่านจานที่สั่งจากตาราง
+P106 [Normal] orderitems และสูตรจากตาราง menu_ingredients แล้วหักวัตถุดิบในตาราง ingredients ถ้ายกเลิกจาน และเลือกปิดเมนู ระบบจะปิดการขายเมนูนั้นในตาราง menus
+P107 [Normal] 6.0 ชำระเงิน / คืนเงิน รวมยอดเงินจากตาราง orders และตาราง orderitems อ่านเงื่อนไขจากตาราง promotions แล้ว
+P108 [Normal] เลือกโปรที่คุ้มที่สุด เมื่อชำระเงินจะบันทึกว่าชำระแล้วในตาราง orders นับจำนวนครั้งที่ใช้โปรในตาราง promotions และเปลี่ยนเป็นโต๊ะว่างในตาราง restaurant_tables สว่ นการคืนเงินจะเปลี่ยนบิลในตาราง orders เป็นคืนเงินแล้ว
+P109 [Heading 2] 7.0 จัดการข้อมูลร้าน
+P110 [Normal] Admin เพิ่ม แก้ไข และลบข้อมูลในตาราง menus, categories, menu_ingredients, ingredients, promotions, restaurant_tables และ users
+P112 [Normal] 8.0 Dashboard อ่านข้อมูลการขายจากตาราง orders และตาราง orderitems มาคำนวณยอดขายและเมนูขายดี
+P113 [Normal] แล้วแสดงให้ Admin
+P114 [Normal] 4. การออกแบบฐานข้อมูล (Data Dictionary) ระบบ Sushi เลอะ ใช้ฐานข้อมูล MySQL ชื่อ csi402db ประกอบด้วยตารางหลัก 9 ตาราง ได้แก่
+P115 [Normal] users, restaurant_tables, categories, menus, ingredients, menu_ingredients, orders, orderitems และ promotions ตาราง users
+P116 [Normal] เก็บข้อมูลผู้ใช้ทุกบทบาท (ลูกค้า พ่อครัว แคชเชียร์ และ Admin) ใช้ Role แยกสิทธิ์การใช้งาน
+P119 [Heading 1] restaurant_tables
+P120 [Normal] เก็บโต๊ะในร้าน ใช้สร้าง QR Code ของแต่ละโต๊ะ และเก็บสถานะการนั่งรอบปัจจุบัน
+P122 [Normal] ตาราง categories เก็บหมวดหมู่อาหาร
+P124 [Heading 1] menus
+P125 [Normal] เก็บรายการอาหารที่ขายในร้าน
+P127 [Heading 1] ingredients
+P128 [Normal] เก็บวัตถุดิบและสต็อกคงเหลือ
+P130 [Heading 1] ตาราง menu_ingredients
+P131 [Normal] เก็บสูตรอาหาร: เมนูหนึ่งใช้วัตถุดิบอะไร ปริมาณเท่าไรต่อ 1 จาน ใช้ตรวจและตัดสต็อก
+P133 [Normal] orders เก็บออเดอร์ ตะกร้าก็เป็นแถวในตารางนี้ที่มีสถานะ "Cart" เมื่อชำระเงินจะเก็บข้อมูลบิลไว้ในแถวเดียวกัน
+P134 [Heading 1] orderitems
+P135 [Normal] เก็บรายการอาหารในแต่ละออเดอร์ หนึ่งออเดอร์มีได้หลายรายการ
+P137 [Normal] promotions
+P138 [Normal] เก็บโปรโมชั่นและเงื่อนไขการใช้
+P140 [Normal] 1.หน้า Login (เข้าสู่ระบบ) หน้า Login เป็นจุดเริ่มต้นของผู้ใช้ทุกบทบาท ทั้งลูกค้า พ่อครัว แคชเชียร์ และผู้ดูแลระบบ
+P141 [Normal] ผู้ใช้กรอกอีเมลหรือเบอร์โทรศัพท์พร้อมรหัสผ่าน ระบบตรวจสอบกับตาราง users ถ้าถูกต้องจะบันทึกข้อมูลลง Session แล้วพาไปหน้าแรกตามบทบาท (Role) ของผู้ใช้
+P142 [Normal] 1.1 ViewModel ที่ใช้ หน้านี้ใช้ UserViewModel รับค่าจากฟอร์ม โดยใช้เพียง 2 ฟิลด์ คือ Email (รับได้ทั้งอีเมลและเบอร์โทร) และ Password
+P144 [Heading 2] 1.2 Controller Action
+P145 [Normal] POST Login ค้นหาผู้ใช้ที่อีเมลหรือเบอร์โทรตรงกันและรหัสผ่านถูกต้อง ถ้าบัญชีถูกปิดจะแจ้งเตือน ถ้าพบจะเก็บ UsersId, Role และ NickName ลง Session แล้วเรียก RedirectByRole เพื่อส่งไปหน้าที่ตรงกับบทบาท ถ้าไม่พบจะส่งข้อความผิดพลาดกลับไปที่ View ผ่าน ViewBag.Status
+P148 [Normal] 1.3 ตัวอย่างโค้ด View ฟอร์มส่งข้อมูลแบบ POST ไปที่ Account/Login ด้วย asp-controller และ asp-action
+P149 [Normal] ช่องกรอกผูกกับ ViewModel ด้วย asp-for
+P151 [Heading 2] 1.4 การเชื่อมต่อฐานข้อมูล
+P153 [Normal] ข้อมูลที่บันทึกลง Session ถูกใช้ทุกหน้าเพื่อแยกสิทธิ์ เช่น MenuController ตรวจ Role ว่าเป็น Customer ก่อนแสดงเมนู
+P154 [Heading 2] หน้า OUTPUT
+P156 [Normal] 2.หน้า Register (สมัครสมาชิก) หน้า Register ให้ผู้ใช้ใหม่สมัครเป็นลูกค้า กรอกชื่อ นามสกุล ชื่อเล่น วันเกิด อีเมล เบอร์โทร
+P157 [Normal] และรหัสผ่าน ระบบตรวจว่าอีเมลไม่ซ้ำ แล้วเพิ่มข้อมูลลงตาราง users โดยกำหนดบทบาทเป็น Customer เสมอ
+P158 [Normal] 2.1 ViewModel ที่ใช้ ใช้ AddUserViewModel ซึ่งมีฟิลด์ ConfirmPassword เพิ่มจากตาราง users
+P159 [Normal] สำหรับยืนยันรหัสผ่าน
+P160 [Normal] {     public string? LastName { get; set; }
+P161 [Normal] public         	publicpublic class  stringstring AddUserViewModel? FirstName { ? NickName {  	getget; ; setset; }; }
+P162 [Normal] publicpublicpublicpublic    stringDateTimestringstring? ConfirmPassword { ? Phone { ? Email { ? BirthDate { getget; ; setsetget; }; };  get  set;  ; }	set ; }
+P163 [Normal] public string? Password { get; set; }     public string? Role { get; set; } }
+P165 [Heading 3] 2.2 Controller Action
+P166 [Normal] POST Register ตรวจ ModelState แล้วค้นหาอีเมลซ้ำ ถ้าไม่ซ้ำจะสร้างออบเจกต์ User ใหม่ แปลงวันเกิดเป็น DateOnly กำหนด Role = Customer จากนั้น _db.Add และ SaveChanges แล้ว Redirect ไปหน้า Login พร้อมข้อความต้อนรับ
+P168 [Normal] 2.3 ตัวอย่างโค้ด View ทุกช่องใช้ asp-for ผูกกับ AddUserViewModel ชื่อ name ของ input จึงตรงกับชื่อ property
+P169 [Normal] ทำให้ Model Binding รับค่าได้อัตโนมัติ
+P171 [Heading 3] 2.4 การเชื่อมต่อฐานข้อมูล
+P172 [Normal] วันเกิดที่กรอกตอนสมัครถูกนำไปใช้ตรวจสิทธิ์โปรวันเกิดที่เคาน์เตอร์ชำระเงิน
+P173 [Heading 2] หน้า OUTPUT
+P175 [Normal] 3.หน้า Profile (โปรไฟล์ของฉัน) หน้าโปรไฟล์ให้ผู้ใช้แก้ไขชื่อ ชื่อเล่น วันเกิด เบอร์โทร และรหัสผ่านของตัวเอง ส่วนอีเมลแก้ไม่ได้
+P176 [Normal] หน้านี้ใช้ร่วมกันทุกบทบาท โดยเลือก Layout ตาม Role
+P177 [Normal] 3.1 ViewModel ที่ใช้ หน้านี้ใช้ Model User (ตาราง users) โดยตรง
+P178 [Heading 3] 3.2 Controller Action
+P179 [Normal] GET Profile ดึงผู้ใช้จาก UsersId ใน Session ส่วน POST Profile ตรวจว่าแก้ไขบัญชีของตัวเองเท่านั้น แล้วอัปเดตเฉพาะฟิลด์ที่อนุญาต
+P182 [Normal] 3.3 ตัวอย่างโค้ด View ฟอร์มใช้ asp-for ผูกกับ Model User ช่องอีเมลตั้งเป็น readonly และส่ง UsersId ไปกับ input
+P183 [Normal] hidden
+P184 [Normal] <form asp-action="Profile" asp-controller="Account" method="post" class="card border-0
+P185 [Normal] shadow-sm rounded-4">
+P186 [Normal] <div class="card-body row g-3">
+P187 [Normal] <input type="hidden" asp-for="UsersId" />
+P188 [Normal] <div class="col-md-6">
+P189 [Normal] <label class="form-label small fw-semibold">ช่อื จรงิ</label>
+P190 [Normal] <input 	 type="text"  	asp-for="FirstName" class="form-control"  />
+P191 [Normal] </div>
+P192 [Normal] <div class="col-md-6">
+P193 [Normal] <label class="form-label small fw-semibold">นามสกลุ</label>
+P194 [Normal] <input 	 type="text"  	asp-for="LastName" class="form-control"  />
+P195 [Normal] </div>
+P196 [Normal] <div class="col-md-6">
+P197 [Normal] <label class="form-label small fw-semibold">ช่อื เล่น</label>
+P198 [Normal] <input 	 type="text"  asp-for="NickName" class="form-control" />
+P199 [Normal] </div>
+P200 [Normal] <div class="col-md-6">
+P201 [Normal] <label class="form-label small fw-semibold">วนั เกดิ <small class="textdanger">(ใชร้ บั โปรวนั เกดิ
+P202 [Normal] 50%)</small></label>
+P203 [Normal] <input 	 type="date"  asp-for="BirthDate" class="form-control" 	 />
+P204 [Normal] </div>
+P205 [Normal] <div class="col-md-6">
+P206 [Normal] <label class="form-label small fw-semibold">อเี มล</label>
+P207 [Normal] <input type="text" asp-for="Email" class="form-control" readonly />             </div>
+P209 [Heading 3] 3.4 การเชื่อมต่อฐานข้อมูล
+P211 [Heading 2] หน้า OUTPUT
+P213 [Normal] 4.หน้า Promotion (โปรโมชั่น) หน้าโปรโมชั่นเป็นหน้าแรกของร้าน แสดงโปรที่เปิดใช้งานอยู่และยังไม่หมดอายุ
+P214 [Normal] เรียงจากส่วนลดมากไปน้อย ถ้าผู้ใช้เข้าสู่ระบบแล้ว
+P215 [Normal] ระบบจะตรวจว่าเป็นสมาชิกใหม่หรือวันนี้เป็นวันเกิดหรือไม่ เพื่อแสดงป้าย "คุณได้สิทธิ์" บนการ์ดโปร
+P216 [Normal] 4.1 ViewModel ที่ใช้ หน้านี้ส่ง List<Promotion> (Model ที่สร้างจากตาราง promotions) ไปที่ View โดยตรง
+P217 [Normal] และส่งสถานะสมาชิกใหม่ / วันเกิดผ่าน ViewBag
+P219 [Heading 3] 4.2 Controller Action
+P220 [Normal] GET Promotion ดึงโปรที่ IsActive และอยู่ในช่วงวันที่ เลือก Layout ตาม Role แล้วตรวจวันเกิดจากตาราง users และตรวจว่าเคยมีบิลที่ชำระแล้วในตาราง orders หรือไม่
+P222 [Heading 3] 4.3 ตัวอย่างโค้ด View
+P223 [Normal] View วนลูป Model สร้างการ์ดโปร เลือกภาพประกอบตามโค้ดโปร และแสดงเงื่อนไข (ยอดขั้นต่ำ ส่วนลดสูงสุด วันหมดอายุ)
+P225 [Heading 3] 4.4 การเชื่อมต่อฐานข้อมูล
+P226 [Normal] หน้านี้อ่านข้อมูลอย่างเดียว ไม่มีการแก้ไขฐานข้อมูล
+P227 [Heading 2] หน้า OUTPUT
+P229 [Normal] 5.หน้า Guests (เปิดโต๊ะ / เลือกจำนวนคน) เมื่อลูกค้าสแกน QR Code ที่โต๊ะ ระบบจะเรียก Menu/Table/{เลขโต๊ะ} เพื่อจำโต๊ะไว้ใน Session
+P230 [Normal] จากนั้นพาไปหน้า Guests ใหเ้ ลือกจำนวนคนเพื่อเปิดโต๊ะ ถ้าโต๊ะเปิดอยู่แล้ว ลูกค้าคนต่อไปจะกดเข้าร่วมโต๊ะ ทุกออเดอร์ของโต๊ะเดียวกันจะรวมเป็นบิลเดียว
+P231 [Normal] 5.1 ViewModel ที่ใช้ หน้านี้ใช้ Model RestaurantTable (ตาราง restaurant_tables) แสดงเลขโต๊ะ จำนวนที่นั่ง
+P232 [Normal] และจำนวนคนที่นั่งอยู่
+P234 [Heading 3] 5.2 Controller Action
+P235 [Normal] GET Table ตรวจว่าโต๊ะมีอยู่และเปิดใช้งาน แล้วเก็บ TableNum ลง Session ถ้ายังไม่เข้าสู่ระบบจะจำไว้ว่ากำลังสแกนแล้วพาไป Login ส่วน POST Guests รับจำนวนคน ถ้าโต๊ะยังไม่เปิดจะบันทึกเวลาเปิด (OpenedAt) และจำนวนคน (CurrentGuests) ลงฐานข้อมูล
+P236 [Normal] HttpContext.Session.SetString("ScanPending", "1");         return GoLogin();
+P237 [Normal] }
+P238 [Normal] return RedirectToAction("Index");
+P239 [Normal] }
+P242 [Normal] 5.3 ตัวอย่างโค้ด View ปุ่มจำนวนคนเป็น radio ชื่อ guestCount และช่องกรอกเพิ่มชื่อ otherCount
+P243 [Normal] ชื่อทั้งสองตรงกับพารามิเตอร์ของ Action Guests
+P244 [Normal] </div>
+P245 [Normal] <form method="post" asp-controller="Menu" asp-action="Guests">
+P246 [Normal] <input type="hidden" name="guestCount" value="@current" />
+P247 [Normal] <button class="btn btn-primary btn-lg w-100 mb-2">เขา้ ร่วมโต๊ะ แลว้ สงั่ อาหาร </button>     </form>
+P248 [Normal] <button class="btn btn-link w-100 text-secondary small" type="button" data-bstoggle="collapse" data-bs-target ="#changeBox">         จ ำนวนคนไม่ถูกตอ้ ง	แกไ้ ขจ ำนวนคน
+P249 [Normal] </button>
+P250 [Normal] }
+P251 [Normal] else if (isOpen)
+P252 [Normal] {
+P253 [Normal] <h5 class="fw-bold text-center mb-1">แกไ้ ขจ ำนวนคนทโ่ี ต๊ะ</h5>
+P254 [Normal] <p class="text-secondary small text-center mb-3">เลอื กจ ำนวนคนก่อนเรมิ่ สงั่ อาหาร</p>
+P255 [Normal] } 	 else
+P256 [Normal] {
+P257 [Normal] <h5 class="fw-bold text-center mb-1">มาทานกนั กคี่ น </h5>
+P258 [Normal] <p class="text-secondary small text-center mb-3">เลอื กจ ำนวนคนก่อนเรมิ่ สงั่ อาหาร</p>
+P259 [Normal] }
+P260 [Normal] @{     string boxClass = "";	    if (isOpen && joined == false)
+P262 [Heading 3] 5.4 การเชื่อมต่อฐานข้อมูล
+P264 [Normal] Session เก็บ TableNum และ JoinedTable เพื่อให้หน้าเมนูรู้ว่าลูกค้านั่งโต๊ะไหน
+P265 [Heading 2] หน้า OUTPUT
+P267 [Normal] 6.หน้า Menu (เมนูอาหาร) หน้าเมนูแสดงอาหารทุกหมวดที่เปิดใช้งาน ค้นหาด้วยชื่อไทยหรืออังกฤษ และกรองตามหมวดหมู่ได้
+P268 [Normal] การ์ดแต่ละใบบอกราคา จำนวนที่เหลือจากสต็อกวัตถุดิบ และจำนวนที่อยู่ในตะกร้า ลูกค้ากดเพิ่มลงตะกร้าได้ทันที
+P269 [Heading 3] 6.1 ViewModel ที่ใช้
+P270 [Normal] MenuCardViewModel รวมข้อมูลจากหลายตารางไว้ในการ์ดเดียว เช่น ชื่อหมวดจาก categories จำนวนที่ทำได้  ที่คำนวณจากวัตถุดิบ และจำนวนในตะกร้า
+P271 [Normal] public 	 class MenuCardViewModel
+P272 [Normal] {
+P273 [Normal] public int MenusId { get; set; }     public int? CatsId { get; set; }	    public string CatName { get; set; } =   "";     public string? ThName { get; set; }     public string? EngName { get; set; }      public string? Desc { get; set ; }         public decimal Price { get; set; }     public string? Img { get; set; }     public bool CanOrder { get; set; }     public int Left { get; set; }     public int InCart { get; set; }
+P274 [Normal] }
+P276 [Heading 3] 6.2 Controller Action
+P277 [Normal] GET Index ตรวจโต๊ะใน Session ดึงหมวดหมู่และเมนูตามคำค้น (cat, q) แล้วสร้างการ์ดทีละเมนู ส่วน POST AddToCart หาออเดอร์สถานะ Cart ของผู้ใช้ ถ้าไม่มีจะสร้างใหม่
+P278 [Normal] แล้วเพิ่มหรือบวกจำนวนรายการใน orderitems
+P281 [Normal] 6.3 ตัวอย่างโค้ด View ปุ่มเพิ่มลงตะกร้าเป็นฟอร์ม POST ขนาดเล็กในการ์ด ส่ง menusId พร้อม cat และ q
+P282 [Normal] เพื่อกลับมาที่หมวดและคำค้นเดิม
+P284 [Heading 3] 6.4 การเชื่อมต่อฐานข้อมูล
+P286 [Normal] ตะกร้าเก็บเป็นออเดอร์สถานะ Cart ในตาราง orders ข้อมูลจึงไม่หายแม้ปิดหน้าเว็บ
+P287 [Heading 2] หน้า OUTPUT
+P289 [Normal] 7.หน้า Cart (ตะกร้าและสั่งอาหาร) หน้าตะกร้าแสดงรายการที่เลือกไว้ เพิ่มหรือลดจำนวน เขียนหมายเหตุรายจาน
+P290 [Normal] และกดยืนยันการสั่งอาหาร ก่อนส่งเข้าครัวระบบจะตรวจว่าวัตถุดิบในคลังพอสำหรับทุกรายการ
+P291 [Heading 3] 7.1 ViewModel ที่ใช้
+P292 [Normal] CartViewModel เก็บรายการในตะกร้า (List<OrderItemViewModel>) จำนวนรายการ และยอดรวม
+P293 [Normal] public class CartViewModel
+P294 [Normal] {
+P295 [Normal] public int OrdersId { get; set; }
+P296 [Normal] public List<OrderItemViewModel> Items { get; set; } = new List<OrderItemViewModel>();      public int Count { get; set; } 	     public decimal Total { get; set; }
+P297 [Normal] }
+P299 [Normal] public class OrderItemViewModel
+P300 [Normal] {
+P301 [Normal] public int OrderItemsId { get; set; }     public int? MenusId { get; set; }	    public string MenuName { get; set; } = "";     public int Quantity { get; set; } 	      public decimal UnitPrice { get; set; }     public decimal SubTotal { get; set; }     public string? Note { get; set; } 	     public bool IsCancelled { get; set; }      public string? CancelReason { get; set; } }
+P303 [Heading 3] 7.2 Controller Action
+P304 [Normal] POST UpdateCart รับ itemId และ change (+1 / -1) ถ้าจำนวนเหลือ 0 จะลบรายการออก ส่วน POST PlaceOrder ตรวจโต๊ะ ตรวจวัตถุดิบตามสูตรอาหาร ถ้าพอจะเปลี่ยนสถานะตะกร้าเป็น Pending บันทึกเลขโต๊ะและยอดรวม แล้วพาไปหน้าติดตามสถานะ
+P307 [Normal] 7.3 ตัวอย่างโค้ด View ปุ่ม − และ + เป็นฟอร์ม POST แยกกัน ส่ง itemId กับ change ด้วย input hidden
+P308 [Normal] ส่วนปุ่มยืนยันส่งฟอร์มไปที่ PlaceOrder
+P309 [Normal] <form method="post" asp-controller="Menu" asp-action="UpdateCart">
+P310 [Normal] <input type="hidden" name="itemId" value="@i.OrderItemsId" 	 />
+P311 [Normal] <input type="hidden" name="change" value="-1" />
+P312 [Normal] <button class="btn btn-sm btn-outline-secondary qty-btn" arialabel="ลดจ ำนวน > </button>
+P313 [Normal] </form>
+P314 [Normal] <span class="fw-bold">@i.Quantity</span>
+P315 [Normal] <form method="post" asp-controller="Menu" asp-action ="UpdateCart" >
+P316 [Normal] <input type="hidden" name="itemId" value="@i.OrderItemsId" />
+P317 [Normal] <input type="hidden" name="change" value="1" />
+P318 [Normal] <button class="btn btn-sm btn-outline-dark qty-btn" arialabel="เพมิ่ จ ำนวน >+</button>
+P319 [Normal] </form>
+P320 [Normal] </div >
+P321 [Normal] </div>
+P323 [Normal] <form method="post" asp-controller="Menu" asp-action="PlaceOrder">
+P324 [Normal] <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold">ยนื ยนั การสงั่ อาหาร</button> </form>
+P326 [Heading 3] 7.4 การเชื่อมต่อฐานข้อมูล
+P328 [Normal] ยังไม่ตัดสต็อกตอนสั่ง ระบบจะตัดวัตถุดิบจริงตอนครัวกดเสร็จสิ้น
+P329 [Normal] ระหว่างนั้นจำนวนที่สั่งไว้ถูกนับเป็นยอดจองแล้ว
+P330 [Heading 2] หน้า OUTPUT
+P332 [Normal] 8.หน้า Status (ติดตามสถานะออเดอร์) หน้าติดตามสถานะแสดงออเดอร์ทุกใบของโต๊ะ ทั้งของตัวเองและเพื่อนร่วมโต๊ะ
+P333 [Normal] พร้อมเส้นความคืบหน้า 3 ขั้น คือ รับออเดอร์ กำลังทำ และเสิร์ฟแล้ว หน้านี้รีเฟรชอัตโนมัติทุก 10 วินาที ลูกค้ายกเลิกออเดอร์ของตัวเองได้ถ้าครัวยังไม่รับ
+P334 [Heading 3] 8.1 ViewModel ที่ใช้
+P335 [Normal] OrderViewModel เก็บข้อมูลออเดอร์หนึ่งใบ รวมชื่อผู้สั่ง ข้อความสถานะ และรายการอาหาร
+P337 [Heading 3] 8.2 Controller Action
+P338 [Normal] GET Status ดึงออเดอร์ของผู้ใช้หรือของโต๊ะเดียวกันที่ยังไม่ชำระ (Pending, Cooking, Served) รวมยอดของโต๊ะ และดึงออเดอร์ที่ถูกยกเลิกตั้งแต่เปิดโต๊ะ ส่วน POST Cancel ยกเลิกได้เฉพาะออเดอร์ของตัวเองที่ยังเป็น Pending
+P341 [Heading 3] 8.3 ตัวอย่างโค้ด View
+P342 [Normal] View กำหนดคลาส done / now ให้แต่ละขั้นตามสถานะ และแสดงปุ่มยกเลิกเฉพาะออเดอร์ของตัวเองที่ยัง Pending
+P343 [Normal] string step2 = "";
+P344 [Normal] stringstringif (o.Status ==   step1 = step3 = "done""""Pending";  	; )
+P346 [Normal] <div class="steps">
+P347 [Normal] <div class="step @step1"><div class="dot"></div>รบั ออเดอร์</div>
+P348 [Normal] <div class="step @step2"><div class="dot"></div>ก ำลงั ท ำ</div>
+P349 [Normal] <div class="step @step3"><div class="dot"></div>เสริ ฟ์ แลว้</div> </div>
+P352 [Heading 3] 8.4 การเชื่อมต่อฐานข้อมูล
+P354 [Normal] สถานะในตาราง orders เปลี่ยนตามลำดับ Cart → Pending → Cooking → Served → Paid
+P355 [Heading 2] หน้า OUTPUT
+P357 [Normal] 9.หน้า History (ประวัติการสั่งอาหาร) หน้าประวัติแสดงออเดอร์ทั้งหมดของลูกค้า พร้อมสรุปจำนวนออเดอร์ ยอดที่จ่าย
+P358 [Normal] และยอดที่ประหยัดจากโปรโมชั่น
+P359 [Normal] 9.1 ViewModel ที่ใช้ ใช้ OrderViewModel ตัวเดียวกับหน้าติดตามสถานะ และส่งยอดรวมผ่าน ViewBag.Spent และ ViewBag.Saved
+P360 [Heading 3] 9.2 Controller Action
+P361 [Normal] GET History ดึงออเดอร์ทุกใบของผู้ใช้ที่ไม่ใช่ตะกร้า แล้วรวมยอดสุทธิ (NetAmount) และส่วนลด (DiscAmount) เฉพาะบิลที่ชำระแล้ว
+P363 [Heading 3] 9.3 ตัวอย่างโค้ด View
+P364 [Normal] View วนลูปแสดงออเดอร์ทีละใบ พร้อมป้ายสถานะ และยอดสุทธิของแต่ละบิล
+P366 [Heading 3] 9.4 การเชื่อมต่อฐานข้อมูล
+P368 [Heading 2] หน้า OUTPUT
+P370 [Normal] 10.หน้า Kitchen (หน้าจอครัว) หน้าจอครัวแสดงออเดอร์ที่รอทำและกำลังทำ เรียงตามเวลาที่สั่ง ออเดอร์ที่รอนานเกิน 20
+P371 [Normal] นาทีจะเปลี่ยนเป็นสีแดง พ่อครัวกดเริ่มทำ กดเสร็จสิ้น หรือยกเลิกบางรายการพร้อมเหตุผลได้ หน้านี้รีเฟรชอัตโนมัติทุก 10 วินาที
+P372 [Normal] 10.1 ViewModel ที่ใช้ ใช้ OrderViewModel เหมือนฝั่งลูกค้า และส่งจำนวนรอทำ กำลังทำ เสร็จวันนี้ ผ่าน ViewBag
+P373 [Heading 3] 10.2 Controller Action
+P374 [Normal] GET Index ดึงออเดอร์ Pending และ Cooking ส่วน POST Start เปลี่ยน Pending เป็น Cooking และ POST Done ตัดสต็อกวัตถุดิบตามสูตรของทุกรายการที่ไม่ถูกยกเลิก แล้วเปลี่ยนสถานะเป็น Served
+P376 [Normal] }
+P379 [Normal] 10.3 ตัวอย่างโค้ด View ปุ่มเริ่มทำและเสร็จสิ้นเป็นฟอร์ม POST ที่ส่ง id ของออเดอร์ทาง asp-route-id
+P380 [Normal] </div>
+P381 [Normal] <a asp-controller="Kitchen" asp-action="CancelOrder" asp-route-id="@o.OrdersId"        class="btn btn-link btn-sm text-danger mt-1 p-0">ปฏเิ สธทงั้ ออเดอร์</a>	</div>
+P383 [Heading 3] 10.4 การเชื่อมต่อฐานข้อมูล
+P384 [Normal] สต็อกถูกตัดตอนกดเสร็จสิ้นเท่านั้น ถ้าออเดอร์ถูกยกเลิกก่อนทำ วัตถุดิบจึงไม่ถูกตัด
+P385 [Heading 2] หน้า OUTPUT
+P387 [Normal] 11.หน้า Cancel (ครัวยกเลิกรายการ / ยกเลิกทั้งออเดอร์) เมื่อครัวทำอาหารบางรายการไม่ได้ เช่น วัตถุดิบหมด พ่อครัวกดยกเลิกเฉพาะรายการนั้น
+P388 [Normal] หรือปฏิเสธทั้งออเดอร์ได้ ระบบให้เลือกเหตุผลซึ่งลูกค้าจะเห็นในหน้าติดตามสถานะ และเลือกปิดขายเมนูนั้นต่อทันทีได้ เพื่อไม่ให้ลูกค้าคนอื่นสั่งเพิ่ม
+P389 [Normal] 11.1 ViewModel ที่ใช้ หน้านี้ไม่ได้ใช้ ViewModel แต่ส่งข้อมูลไปที่ View ผ่าน ViewBag ได้แก่ Mode (item หรือ order) Id ชื่อรายการ และเลขโต๊ะ ทั้งสองโหมดใช้ View เดียวกันคือ Cancel.cshtml
+P390 [Heading 3] 11.2 Controller Action
+P391 [Normal] GET CancelItem ดึงรายการและออเดอร์เพื่อแสดงชื่อเมนูกับเลขโต๊ะ ส่วน POST CancelItem ตรวจว่าออเดอร์ยังเป็น Pending หรือ Cooking แล้วเปลี่ยน ItemStatus เป็น Cancelled พร้อมเหตุผล ถ้าติ๊กปิดขายจะตั้ง IsAvailable ของเมนูเป็น false แล้วคำนวณยอดออเดอร์ใหม่ (RecalcOrder) ส่วน POST CancelOrder ยกเลิกทุกรายการในออเดอร์ด้วยเหตุผลเดียวกัน
+P393 [Normal] {[public HttpPost	if  IActionResult CancelItem((IsChef() == ] 	false) returnint RedirectToAction( id, string? reason, "Login"bool,  "Account"closeMenu));
+P396 [Heading 3] 11.3 ตัวอย่างโค้ด View
+P397 [Normal] View เลือกฟอร์มตาม ViewBag.Mode โหมดรายการส่งไปที่ CancelItem พร้อม checkbox ชื่อ closeMenu ส่วนโหมดออเดอร์ส่งไปที่ CancelOrder ทั้งสองฟอร์มส่งเหตุผลด้วย select ชื่อ reason
+P399 [Heading 3] 11.4 การเชื่อมต่อฐานข้อมูล
+P401 [Normal] รายการที่ถูกยกเลิกไม่ถูกลบออกจากฐานข้อมูล แต่เปลี่ยนสถานะเป็น Cancelled
+P402 [Normal] จึงยังเห็นประวัติและเหตุผลได้ และไม่ถูกนำไปคิดเงิน
+P403 [Heading 2] หน้า OUTPUT
+P405 [Normal] หน้าจอครัวหลังยกเลิกรายการ
+P407 [Normal] 12.หน้า Cashier (เคาน์เตอร์ชำระเงิน) หน้าเคาน์เตอร์แสดงทุกโต๊ะพร้อมยอดค้างชำระ แคชเชียร์เปิดบิลรวมของโต๊ะ
+P408 [Normal] ระบบคำนวณทุกโปรที่โต๊ะเข้าเงื่อนไขและเลือกโปรที่ลดได้มากที่สุดให้ (1 โปรต่อบิล) รับชำระด้วยเงินสด พร้อมเพย์ หรือบัตร แล้วออกใบเสร็จ ถ้ายังมีออเดอร์ที่ครัวยังทำไม่เสร็จ ระบบจะไม่ให้รับชำระ
+P409 [Heading 3] 12.1 ViewModel ที่ใช้
+P410 [Normal] TableSummaryViewModel ใช้กับช่องโต๊ะในหน้าแรก ส่วน BillViewModel เก็บบิลทั้งโต๊ะ รวมรายการโปร (PromoOption) ที่บอกว่าใช้ได้หรือไม่พร้อมเหตุผล
+P412 [Normal] {
+P413 [Normal] public         	publicpublic class  stringstring PromoOption  Code { Title {  getget; ; setset; } = ; } = """"; ;
+P414 [Normal] publicpublicpublic   stringdecimalstring? Desc {   Reason { Discount { getget; get; setset; ; }set; } =   ; }	 ""	;
+P415 [Normal] public bool Eligible { get; set; }
+P416 [Normal] }
+P418 [Heading 3] 12.2 Controller Action
+P419 [Normal] GET Bill สร้างบิลจากทุกออเดอร์ที่ยังไม่ชำระของโต๊ะ ส่วน POST Pay ตรวจว่าทุกออเดอร์เสิร์ฟแล้ว ตรวจเงินสดที่รับ แล้วออกเลขใบเสร็จ เฉลี่ยส่วนลดลงแต่ละออเดอร์ เปลี่ยนสถานะเป็น Paid เพิ่มจำนวนการใช้โปร และปิดโต๊ะ
+P420 [Normal] return View(bill);
+P421 [Normal] }
+P424 [Normal] 12.3 ตัวอย่างโค้ด View ฟอร์มรับชำระส่งเลขโต๊ะ จำนวนคน และโค้ดโปรที่เลือกด้วย input hidden ส่วนวิธีชำระเป็น radio
+P425 [Normal] ชื่อ paymentMethod
+P427 [Heading 3] 12.4 การเชื่อมต่อฐานข้อมูล
+P429 [Normal] เลขใบเสร็จ (OrderCode) ถูกเขียนลงทุกออเดอร์ของโต๊ะ เพื่อให้รวมเป็นบิลเดียวและใช้คืนเงินทั้งบิลได้
+P430 [Heading 2] หน้า OUTPUT
+P432 [Normal] ใบเสร็จหลังรับชำระ
+P434 [Normal] 13.หน้า RemoveItem (เคาน์เตอร์ลบรายการออกจากบิล) ก่อนรับชำระเงิน แคชเชียร์ลบรายการที่ไม่ควรคิดเงินออกจากบิลของโต๊ะได้ เช่น
+P435 [Normal] เสิร์ฟผิดรายการหรืออาหารมีปัญหา โดยต้องเลือกเหตุผลทุกครั้ง
+P436 [Normal] 13.1 ViewModel ที่ใช้ หน้านี้ไม่ได้ใช้ ViewModel ข้อมูลที่แสดงส่งผ่าน ViewBag ได้แก่ Id ของรายการ
+P437 [Normal] ชื่อเมนูพร้อมจำนวน และเลขโต๊ะ
+P438 [Heading 3] 13.2 Controller Action
+P439 [Normal] GET RemoveItem ดึงรายการ ออเดอร์ และชื่อเมนูมาแสดง ส่วน POST RemoveItem ตรวจว่าบิลยังไม่ได้ชำระ เปลี่ยนรายการเป็น Cancelled บันทึกว่าลบโดย Cashier พร้อมเหตุผล แล้วคำนวณยอดออเดอร์ใหม่ ถ้าโต๊ะไม่มีออเดอร์ค้างแล้วจะกลับหน้ารวมโต๊ะ ถ้ายังมีจะกลับไปที่บิลเดิม
+P442 [Normal] 13.3 ตัวอย่างโค้ด View ฟอร์มส่งแบบ POST ไปที่ RemoveItem พร้อม id ทาง asp-route-id และเหตุผลด้วย select ชื่อ
+P443 [Normal] reason ปุ่มยกเลิกพากลับไปที่บิลของโต๊ะเดิม
+P444 [Normal] <form method="post" asp-controller="Cashier" asp-action="RemoveItem" asp-routeid="@ViewBag.Id">
+P445 [Normal] <label class="form-label small fw-semibold">เหตุผล</label>
+P446 [Normal] <select name="reason" class="form 	-select mb-3">
+P447 [Normal] <option>เสริ ฟ์ ผดิ รายการ</option>
+P448 [Normal] <option>ลูกคา้ ไม่ตอ้ งการ	ยกเลกิ</option>
+P449 [Normal] <option>อาหารมปี ัญหา</option>
+P450 [Normal] <option>สงั่ ซำ ้ โดยไม่ตงั้ ใจ</option>
+P451 [Normal] </select>
+P452 [Normal] <div class="d-flex gap-2">
+P453 [Normal] <a asp-controller="Cashier" asp-action="Bill" asp-routeid="@ViewBag.TableNum" class="btn btn-light flex-fill">ยกเลกิ</a>
+P454 [Normal] <button class="btn btn-danger flex-fill">ลบรายการ</button>
+P455 [Normal] </div >
+P456 [Normal] </form>
+P457 [Normal] </div >
+P458 [Normal] </div>
+P460 [Heading 3] 13.4 การเชื่อมต่อฐานข้อมูล
+P462 [Normal] ยอดรวมของบิลลดลงทันทีหลังลบ เพราะ RecalcOrder
+P463 [Normal] คิดยอดใหม่จากรายการที่ยังไม่ถูกยกเลิกเท่านั้น
+P464 [Heading 2] หน้า OUTPUT
+P466 [Normal] 14.หน้า Refund (ยกเลิกบิล / คืนเงิน) หลังรับชำระเงินแล้ว ถ้าคิดเงินผิดหรือลูกค้าร้องเรียน
+P467 [Normal] แคชเชียร์หรือผู้ดูแลระบบคืนเงินทั้งบิลได้จากหน้าใบเสร็จ โดยต้องระบุเหตุผล บิลที่คืนเงินแล้วจะไม่ถูกนับในยอดขาย และสิทธิ์โปรโมชั่นที่ใช้จะถูกคืน
+P468 [Normal] 14.1 ViewModel ที่ใช้ หน้าใบเสร็จใช้ BillViewModel ตัวเดียวกับหน้าบิล ส่วนสถานะการคืนเงินส่งผ่าน
+P469 [Normal] ViewBag.Refunded, ViewBag.RefundedAt และ ViewBag.RefundReason
+P470 [Heading 3] 14.2 Controller Action
+P471 [Normal] POST Refund รับเลขใบเสร็จ (code) และเหตุผล ถ้าไม่ระบุเหตุผลจะแจ้งเตือน จากนั้นหาทุกออเดอร์ที่ใช้เลขใบเสร็จนี้และสถานะ Paid เปลี่ยนเป็น Refunded บันทึกเวลาและผู้คืนเงิน แล้วลดจำนวนการใช้โปร (UsedCount) ของโปรที่ใช้ในบิลนี้ลง 1
+P473 [Normal] 14.3 ตัวอย่างโค้ด View ฟอร์มคืนเงินแสดงใต้ใบเสร็จเฉพาะบิลที่ยังไม่เคยคืนเงิน ส่งเลขใบเสร็จด้วย input hidden ชื่อ code
+P474 [Normal] และเหตุผลด้วยช่อง reason ที่บังคับกรอก
+P476 [Heading 3] 14.4 การเชื่อมต่อฐานข้อมูล
+P478 [Normal] Dashboard และหน้าเคาน์เตอร์นับยอดขายเฉพาะสถานะ Paid บิลที่เป็น Refunded จึงหายจากยอดขายโดยอัตโนมัติ
+P479 [Heading 2] หน้า OUTPUT
+P481 [Normal] รายการบิลวันนี้แสดงป้ายคืนเงิน
+P483 [Normal] 15.หน้า Dashboard (ภาพรวมยอดขาย - Admin) หน้า Dashboard สรุปภาพรวมร้านสำหรับผู้ดูแลระบบ ได้แก่ ยอดขายวันนี้และเดือนนี้
+P484 [Normal] ส่วนลดที่ให้ไป จำนวนโต๊ะที่มีลูกค้า กราฟยอดขาย 7 วัน เมนูขายดี วัตถุดิบใกล้หมด การใช้โปรโมชั่น และบิลล่าสุดของวันนี้
+P485 [Heading 3] 15.1 ViewModel ที่ใช้
+P486 [Normal] DashboardViewModel รวมตัวเลขสรุปและรายการย่อยทั้งหมดไว้ใน Model เดียว
+P488 [Heading 3] 15.2 Controller Action
+P489 [Normal] GET Dashboard ดึงบิลที่ชำระแล้วตั้งแต่ต้นเดือนหรือ 7 วันก่อน แล้วรวมยอดวันนี้และเดือนนี้ โดยนับบิลจากเลขใบเสร็จ (OrderCode) ไม่ให้ซ้ำ จากนั้นคำนวณยอดรายวัน เมนูขายดี และวัตถุดิบที่ต่ำกว่าเกณฑ์
+P491 [Heading 3] 15.3 ตัวอย่างโค้ด View
+P492 [Normal] View แสดงตัวเลขจาก Model ในการ์ดสรุป 4 ใบ
+P494 [Heading 3] 15.4 การเชื่อมต่อฐานข้อมูล
+P496 [Normal] ข้อมูลทั้งหมดคำนวณใน Controller แลว้ ส่ง DashboardViewModel ไปที่ View ครั้งเดียว
+P497 [Heading 2] หน้า OUTPUT
+P499 [Normal] 16.หน้าจัดการเมนูและหมวดหมู่ (Admin) ผู้ดูแลระบบดูรายการเมนูทั้งหมดพร้อมสูตรวัตถุดิบ เพิ่ม แก้ไข เปิด/ปิดการขาย และลบเมนู
+P500 [Normal] ตอนเพิ่มเมนูอัปโหลดรูปและกำหนดสูตรได้ หน้าหมวดหมู่ใช้เพิ่ม แก้ไข และเปิด/ปิดหมวด
+P501 [Heading 3] 16.1 ViewModel ที่ใช้
+P502 [Normal] MenuRowViewModel ใช้แสดงแถวในตารางเมนู ส่วน MenuFormViewModel
+P503 [Normal] ใช้กับฟอร์มเพิ่ม/แก้ไข มี IFormFile สำหรับรับไฟล์รูป และรายการสูตร (Recipe)
+P505 [Heading 3] 16.2 Controller Action
+P506 [Normal] POST AddMenu ตรวจชื่อและราคา บันทึกเมนูลงตาราง menus เรียก SaveImage เพื่อบันทึกไฟล์รูปลง wwwroot/images/menus แล้วบันทึกสูตรลง menu_ingredients ส่วน
+P507 [Normal] SaveCategory เพิ่มหมวดใหม่เมื่อ CatsId = 0 และแก้ไขเมื่อมีค่า
+P511 [Normal] 16.3 ตัวอย่างโค้ด View ฟอร์มเมนูต้องใช้ enctype="multipart/form-data" เพื่อส่งไฟล์รูปไปพร้อมข้อมูล
+P513 [Heading 3] 16.4 การเชื่อมต่อฐานข้อมูล
+P515 [Normal] ไฟล์รูปเก็บในโฟลเดอร์ของเว็บ ส่วนฐานข้อมูลเก็บเฉพาะ path ของรูปในคอลัมน์ MenuImg
+P516 [Heading 2] หน้า OUTPUT
+P518 [Normal] หมวดหมู่อาหาร
+P520 [Normal] 17.หน้า EditCategory (แก้ไขหมวดหมู่อาหาร - Admin) ผู้ดูแลระบบแก้ไขชื่อภาษาไทย ชื่อภาษาอังกฤษ และรายละเอียดของหมวดหมู่อาหารได้
+P521 [Normal] ชื่อหมวดที่แก้จะเปลี่ยนในแถบหมวดหมู่ของหน้าเมนูลูกค้าทันที
+P522 [Normal] 17.1 ViewModel ที่ใช้ หน้านี้ใช้ Model Category (ตาราง categories) โดยตรง
+P523 [Normal] public partial class Category
+P524 [Normal] {
+P525 [Normal] public int CatsId { get; set; }
+P527 [Normal] public string? CatThName { get; set; }
+P529 [Normal] public string? CatEngName { get; set; }
+P531 [Normal] public bool? IsActive { get; set; }
+P533 [Normal] public string? DescCat { get; set; }
+P535 [Normal] public virtual ICollection<Menu> Menus { get; set; } = new List<Menu>(); }
+P537 [Heading 3] 17.2 Controller Action
+P538 [Normal] GET EditCategory ดึงหมวดหมู่ตาม id แล้วส่งไปที่ View ส่วนการบันทึกใช้ POST SaveCategory ตัวเดียวกับหน้าเพิ่มหมวดหมู่ (อยู่ในหัวข้อที่ 16) ซึ่งแยกการเพิ่มกับการแก้ไขจาก CatsId
+P539 [Normal] public IActionResult EditCategory(int id)
+P540 [Normal] {
+P541 [Normal] if (IsAdmin() == false) return GoLogin();
+P542 [Normal] var c = (from x in _db.Categories where x.CatsId == id select x).FirstOrDefault();     if (c == null)  return RedirectToAction("CategoryList");     return View(c);
+P543 [Normal] }
+P545 [Normal] 17.3 ตัวอย่างโค้ด View ฟอร์มส่ง CatsId ด้วย input hidden ทำให้ SaveCategory รู้ว่าเป็นการแก้ไข ไม่ใช่เพิ่มใหม่
+P546 [Normal] <div class="mb-3">
+P547 [Normal] <label class="form-label small fw-semibold">รายละเอยี ด</label>
+P548 [Normal] <input 	 asp-for="DescCat" class="form-control" 	 />
+P549 [Normal] </div>
+P550 [Normal] <button class="btn btn-primary"> บนั ทกึ</button>
+P552 [Heading 3] 17.4 การเชื่อมต่อฐานข้อมูล
+P554 [Heading 2] หน้า OUTPUT
+P556 [Normal] 18.หน้าจัดการสต็อก โปรโมชั่น และโต๊ะ (Admin) หน้าสต็อกแสดงวัตถุดิบ คงเหลือ ยอดที่ถูกจองจากออเดอร์ที่ยังไม่ทำ และเมนูที่ใช้วัตถุดิบนั้น
+P557 [Normal] รับของเข้าได้ทันที หน้าโปรโมชั่นใช้เพิ่มและแก้ไขโปร หน้าโต๊ะใช้เพิ่มโต๊ะ แก้จำนวนที่นั่ง และพิมพ์ QR Code ประจำโต๊ะ
+P558 [Heading 3] 18.1 ViewModel ที่ใช้
+P559 [Normal] StockRowViewModel รวมข้อมูลวัตถุดิบกับยอดจองและรายชื่อเมนูที่ใช้
+P560 [Normal] public 	 class StockRowViewModel
+P561 [Normal] {
+P562 [Normal] public int IngId { get; set; }     public string? IngThName { get; set; }     public string? IngEngName { get; set; }  	     public decimal Quantity { get; set; }     public decimal MinimumThreshold { get; set; }      public string? Unit { get; set; } 	 	 	     public DateTime? LastRestocked { get; set; }     public decimal Reserved { get; set; }     public string UsedIn { get; set; } = ""; }
+P564 [Heading 3] 18.2 Controller Action
+P565 [Normal] POST Restock บวกจำนวนวัตถุดิบและบันทึกวันที่รับเข้า POST SavePromotion ตรวจข้อมูลโปรโมชั่นก่อนบันทึก ส่วน POST AddTable ตรวจเลขโต๊ะไม่ซ้ำแล้วเพิ่มโต๊ะใหม่
+P569 [Normal] 18.3 ตัวอย่างโค้ด View ช่องรับของเข้าในแต่ละแถวเป็นฟอร์ม POST ส่ง id ของวัตถุดิบและจำนวน (amount)
+P570 [Normal] <form method="post" asp-controller="Admin" asp-action="Restock" asp-route-id="@i.IngId" class="input-group input-group-sm">
+P571 [Normal] <input type="number" step="0.01" min="0.01" name="amount" class="form-control" placeholder="จ ำนวน required />
+P572 [Normal] <button class="btn btn-outline-success">+ รบั เขา้</button>
+P573 [Normal] </form>
+P574 [Normal] </td>
+P575 [Normal] <td class="text-end text-nowrap">
+P576 [Normal] <a asp-controller="Admin" asp-action="EditStock" asp-route-id="@i.IngId" class="btn btnsm btn-outline-primary">แกไ้ ข</a>
+P577 [Normal] <form method="post" asp-controller="Admin" asp-action="DeleteStock" asp-routeid="@i.IngId" class="d-inline"
+P579 [Heading 3] 18.4 การเชื่อมต่อฐานข้อมูล
+P581 [Normal] QR Code แต่ละโต๊ะชี้ไปที่ Menu/Table/{เลขโต๊ะ} ซึ่งเป็นจุดเริ่มการสั่งอาหารของลูกค้า
+P582 [Heading 2] หน้า OUTPUT
+P584 [Normal] ฟอร์มเพิ่มโปรโมชั่น
+P587 [Normal] 19.หน้า StockForm (เพิ่ม / แก้ไขวัตถุดิบ - Admin) ผู้ดูแลระบบเพิ่มวัตถุดิบใหม่ หรือแก้ไขชื่อ จำนวนคงเหลือ หน่วย และจำนวนขั้นต่ำสำหรับแจ้งเตือน
+P588 [Normal] วัตถุดิบที่เหลือต่ำกว่าขั้นต่ำจะขึ้นในการ์ดวัตถุดิบใกล้หมดของ Dashboard
+P589 [Normal] 19.1 ViewModel ที่ใช้ หน้านี้ใช้ Model Ingredient (ตาราง ingredients) โดยตรง ทั้งตอนเพิ่มและตอนแก้ไข
+P590 [Normal] public partial class Ingredient
+P591 [Normal] {
+P592 [Normal] public int IngId { get; set; }
+P594 [Normal] public string? IngThName { get; set; }
+P596 [Normal] public string? IngEngName { get; set; }
+P598 [Normal] public decimal? Quantity { get; set; }
+P600 [Normal] public string? Unit { get; set; }
+P602 [Normal] public decimal? MinimumThreshold { get; set; }
+P604 [Normal] public DateTime? LastRestocked { get; set; } }
+P606 [Heading 3] 19.2 Controller Action
+P607 [Normal] GET AddStock สร้าง Ingredient ว่างแล้วเปิด View StockForm ส่วน GET EditStock ดึงวัตถุดิบตาม id แล้วเปิด View เดียวกัน POST SaveStock แยกการเพิ่มกับการแก้ไขจาก IngId ถ้าเป็น 0 จะเพิ่มใหม่พร้อมบันทึกวันที่รับเข้า ถ้ามีค่าจะอัปเดตข้อมูลเดิม
+P609 [Normal] public IActionResult EditStock(int id)
+P610 [Normal] { 	 	 	     if (IsAdmin() == false) return GoLogin();
+P611 [Normal] var i = (from x in _db.Ingredients where x.IngId == id select x).FirstOrDefault();     if (i == null) return RedirectToAction("StockList");      return View("StockForm", i);
+P612 [Normal] }
+P615 [Normal] 19.3 ตัวอย่างโค้ด View ทุกช่องผูกกับ Model ด้วย asp-for และส่ง IngId ไปกับ input hidden
+P616 [Normal] <input asp-for="MinimumThreshold" type="number" step="0.01" min="0" class="formcontrol" />
+P617 [Normal] </div>
+P618 [Normal] <div class="col-12">
+P619 [Normal] <button class="btn btn-primary"> บนั ทกึ</button>
+P620 [Normal] </div >
+P621 [Normal] </form>
+P623 [Heading 3] 19.4 การเชื่อมต่อฐานข้อมูล
+P625 [Normal] จำนวนคงเหลือในตารางนี้ถูกตัดอัตโนมัติเมื่อครัวกดทำอาหารเสร็จ ตามสูตรในตาราง
+P626 [Normal] menu_ingredients
+P627 [Heading 2] หน้า OUTPUT
+P629 [Normal] 20.หน้าจัดการผู้ใช้ (Admin) ผู้ดูแลระบบดูรายชื่อผู้ใช้ทั้งหมดพร้อมจำนวนแต่ละบทบาท เพิ่มผู้ใช้และกำหนดบทบาทได้ 4 แบบ (Customer, Admin, Chef, Cashier) แก้ไขข้อมูล เปิด/ปิดการใช้งาน และลบบัญชี
+P630 [Heading 3] 20.1 ViewModel ที่ใช้
+P631 [Normal] UserList ใช้ UserViewModel แสดงข้อมูลแต่ละแถว ส่วนหน้าเพิ่มผู้ใช้ใช้ AddUserViewModel ตัวเดียวกับหน้าสมัครสมาชิก แต่ให้เลือก Role ได้
+P632 [Heading 3] 20.2 Controller Action
+P633 [Normal] GET UserList แปลง User จากฐานข้อมูลเป็น UserViewModel และนับจำนวนแต่ละบทบาท
+P634 [Normal] POST AddUser ตรวจอีเมลซ้ำแล้วเพิ่มผู้ใช้ตาม Role ที่เลือก ส่วน POST EditUser อัปเดตข้อมูลรวมถึงบทบาท
+P636 [Normal] [public{     HttpPost	if  IActionResult AddUser((IsAdmin() == ] 	false) returnAddUserViewModel GoLogin();  	model)
+P639 [Normal] 20.3 ตัวอย่างโค้ด View ตัวเลือกบทบาทเป็น radio ชื่อ Role ตรงกับ property Role ใน AddUserViewModel
+P640 [Normal] <div class="role-selector">
+P641 [Normal] <div class="role-option">
+P642 [Normal] <input type="radio" name="Role" id="roleCustomer" value="Customer" checked />
+P643 [Normal] <label class="role-label" for="roleCustomer">
+P644 [Normal] <div class="role-icon customer">
+P645 [Normal] </div >
+P646 [Normal] <div>
+P647 [Normal] <div class="role-name">Customer</div>
+P648 [Normal] <div class="role-desc">สงั่ อาหารไดท้ วั่ ไป</div>
+P649 [Normal] </div>
+P650 [Normal] </label>
+P651 [Normal] </div>
+P652 [Normal] <div class="role-option">
+P654 [Heading 3] 20.4 การเชื่อมต่อฐานข้อมูล
+P655 [Normal] บทบาทที่บันทึกในคอลัมน์ Role เป็นตัวกำหนดว่าผู้ใช้เข้าหน้าใดได้หลังเข้าสู่ระบบ
+P656 [Heading 2] หน้า OUTPUT
+P658 [Normal] แก้ไขผู้ใช้
+TABLE 0: 12x6
+  ชื่อ Field  | ชนิดข้อมูล  | ขนาด  | Null  | Key  | คำอธิบาย 
+  Users_ID  | INT  | -  | NOT NULL  | PK  | รหัสผู้ใช้ (เพิ่มอัตโนมัติ) 
+  FirstName  | VARCHAR  | 100  | NULL  | -  | ชื่อ 
+  LastName  | VARCHAR  | 100  | NULL  | -  | นามสกุล 
+  NickName  | VARCHAR  | 50  | NULL  | -  | ชื่อเล่น ใช้แสดงในระบบ 
+TABLE 1: 7x6
+  ชื่อ Field  | ชนิดข้อมูล  | ขนาด  | Null  | Key  | คำอธิบาย 
+  Table_ID  | INT  | -  | NOT NULL  | PK  | รหัสโต๊ะ (เพิ่มอัตโนมัติ) 
+  TableNum  | VARCHAR  | 10  | NOT NULL  | UNIQUE  | หมายเลขโต๊ะ ใช้ใน URL ของ QR Code 
+  Seats  | INT  | -  | NULL  | -  | จำนวนที่นั่ง (ค่าเริ่มต้น 4) 
+  IsActive  | TINYINT  | 1  | NULL  | -  | เปิดให้ใช้งานโต๊ะ (ค่าเริ่มต้น 1) 
+TABLE 2: 6x6
+  ชื่อ Field  | ชนิดข้อมูล  | ขนาด  | Null  | Key  | คำอธิบาย 
+  Cats_ID  | INT  | -  | NOT NULL  | PK  | รหัสหมวดหมู่ (เพิ่มอัตโนมัติ) 
+  Cat_ThName  | VARCHAR  | 100  | NULL  | -  | ชื่อหมวดหมู่ภาษาไทย 
+  Cat_EngName  | VARCHAR  | 100  | NULL  | -  | ชื่อหมวดหมู่ภาษาอังกฤษ 
+  IsActive  | TINYINT  | 1  | NULL  | -  | แสดงหมวดหมู่ 1 = แสดง, 0 = ซ่อน 
+TABLE 3: 10x6
+  ชื่อ Field  | ชนิดข้อมูล  | ขนาด  | Null  | Key  | คำอธิบาย 
+  Menus_ID  | INT  | -  | NOT NULL  | PK  | รหัสเมนู (เพิ่มอัตโนมัติ) 
+  Cats_ID  | INT  | -  | NULL  | FK  | รหัสหมวดหมู่ (อ้างอิง categories) 
+  Menu_ThName  | VARCHAR  | 150  | NULL  | -  | ชื่อเมนูภาษาไทย 
+  Menu_EngName  | VARCHAR  | 150  | NULL  | -  | ชื่อเมนูภาษาอังกฤษ 
+TABLE 4: 8x6
+  ชื่อ Field  | ชนิดข้อมูล  | ขนาด  | Null  | Key  | คำอธิบาย 
+  Ing_ID  | INT  | -  | NOT NULL  | PK  | รหัสวัตถุดิบ (เพิ่มอัตโนมัติ) 
+  Ing_ThName  | VARCHAR  | 150  | NULL  | -  | ชื่อวัตถุดิบภาษาไทย 
+  Ing_EngName  | VARCHAR  | 150  | NULL  | -  | ชื่อวัตถุดิบภาษาอังกฤษ 
+  Quantity  | DECIMAL  | 10,2  | NULL  | -  | จำนวนคงเหลือ 
+TABLE 5: 5x6
+  ชื่อ Field  | ชนิดข้อมูล  | ขนาด  | Null  | Key  | คำอธิบาย 
+  MI_ID  | INT  | -  | NOT NULL  | PK  | รหัสแถวสูตร (เพิ่มอัตโนมัติ) 
+  Menus_ID  | INT  | -  | NOT NULL  | FK  | รหัสเมนู (อ้างอิง menus) 
+  Ing_ID  | INT  | -  | NOT NULL  | FK  | รหัสวัตถุดิบ (อ้างอิง ingredients) 
+  QtyUsed  | DECIMAL  | 10,2  | NOT NULL  | -  | ปริมาณที่ใช้ต่อ 1 จาน (ค่าเริ่มต้น 0) 
+TABLE 6: 16x6
+  ชื่อ Field  | ชนิดข้อมูล  | ขนาด  | Null  | Key  | คำอธิบาย 
+  Orders_ID  | INT  | -  | NOT NULL  | PK  | รหัสออเดอร์ (เพิ่มอัตโนมัติ) 
+  OrderCode  | VARCHAR  | 20  | NULL  | -  | เลขที่ใบเสร็จ (ใส่ตอนชำระเงิน) 
+  Users_ID  | INT  | -  | NULL  | FK  | ผู้สั่ง (อ้างอิง users) 
+  TableNum  | VARCHAR  | 10  | NULL  | -  | หมายเลขโต๊ะ (ตรงกับ restaurant_tables.TableNum) 
+TABLE 7: 11x6
+  ชื่อ Field  | ชนิดข้อมูล  | ขนาด  | Null  | Key  | คำอธิบาย 
+  OrderItems_ID  | INT  | -  | NOT NULL  | PK  | รหัสรายการ (เพิ่มอัตโนมัติ) 
+  Orders_ID  | INT  | -  | NULL  | FK  | รหัสออเดอร์ (อ้างอิง orders) 
+  Menus_ID  | INT  | -  | NULL  | FK  | รหัสเมนู (อ้างอิง menus) 
+  Quantity  | INT  | -  | NULL  | -  | จำนวนจาน 
+TABLE 8: 16x6
+  ชื่อ Field  | ชนิดข้อมูล  | ขนาด  | Null  | Key  | คำอธิบาย 
+  Pmt_ID  | INT  | -  | NOT NULL  | PK  | รหัสโปรโมชั่น (เพิ่มอัตโนมัติ) 
+  Code  | VARCHAR  | 50  | NULL  | -  | โค้ดโปร เช่น NEWMEMBER (ห้ามซ้ำ ตรวจในโปรแกรม) 
+  Title  | VARCHAR  | 150  | NULL  | -  | ชื่อโปรโมชั่น 
+  PmtDesc  | VARCHAR  | 500  | NULL  | -  | รายละเอียดโปรโมชั่น 
+TABLE 9: 1x1
+  public class UserViewModel  / { 	 	  /     public int Id { get; set; } /     public string? FirstName { get; set; }     public string? LastName { get; set  ; }  	     public string? NickName { get; set; }     public string? Email { get; set; }     public string? Phone { get; set; }     public DateTime? BirthDate { get; set; } /     public string? Role { get; set; } 	 	  /     public DateTime CreatedAt { get; set; } = DateTime.Now;     public string? Password { get; set; }     public bool IsActive { get; set; } = true; } 
+TABLE 10: 2x1
+  [HttpPost 	] 	 	 	  / public IActionResult Login(UserViewModel data) / { /     var user = (from u in _db.Users /                 where (u.Email == data.Email || u.Phone == data.Email) /                       && u.Password == data.Password                 select u).FirstOrDefault();  /   /     if (user != null && user.IsActive == false)  /     { 	  /         ViewBag.Status = "บญั ชนี ้ถี ูกปิดการใชง้ าน กรุณาตดิ ต่อผดู้ ูแลรา้ น";          return View(data);  /     } /   /     if (user != null)  /     {         bool scanPending = HttpContext.Session.GetString("ScanPending" ) == "1";  /         var scannedTable = HttpContext.Session.GetString("TableNum"); /         HttpContext.Session.Clear(); 	  /         if (scanPending && scannedTable != null) /             HttpContext.Session.SetString("TableNum", scannedTable); 
+    /         HttpContext.Session.SetInt32("UsersId", user.UsersId); 	   /         HttpContext.Session.SetString("UserEmail", user.Email ?? "");         HttpContext.Session.SetString("Role", user.Role ?? "Customer");         if (string.IsNullOrEmpty(user.NickName))  /         { 	  /             HttpContext.Session.SetString("NickName", user.FirstName ?? "ผใู้ ช้"); /         }  	 	         else /         { /             HttpContext.Session.SetString("NickName", user.NickName);         }  /   /         return RedirectByRole(user.Role);  /     }  	 	     else /     { /         ViewBag.Status = "Email / เบอรโ์ ทร หรอื Password ไม่ถูกตอ้ ง";          	 return View(data);  /     } / }
+TABLE 11: 1x1
+  private IActionResult RedirectByRole(string? role)  / { 	 	  /     if (role == "Admin" || role == "Allmight") return RedirectToAction("Dashboard", "Admin");     if (role == "Chef") return RedirectToAction("Index", "Kitchen");     if (role == "Cashier") return RedirectToAction("Index", "Cashier");  /   /     if (HttpContext.Session.GetString("TableNum") != null)         return RedirectToAction("Index", "Menu");      return RedirectToAction("Promotion", "Home"); / } 
+TABLE 12: 2x1
+  <form method="post" asp-controller="Account" asp-action="Login">     <div class="mb-3"> 	  /         <label for="email" /                class="form-label fw-semibold text-secondary small d-flex align-items-center gap-1"> 	             อเี มล /             เบอรโ์ ทรศพั ท์  /         </label>  /         <input type="text" id="email" name="Email" placeholder="example@email.com /  / 0xxxxxxxx" 	  /                class="form-control" asp-for="Email"/> /     </div> 	  /     <div class="mb-3"> /         <label for="password"                class="form-label fw-semibold text-secondary small d-flex align-items-center gap-1"> 	             รหสั ผ่าน         </label> 
+          <input type="password" id="password" name="Password" asp-for="Password" placeholder ="••••••••" 	 	 	                class="form-control" /> /     </div> /     <div class="d-flex justify-content-between align-items-center mb-4"> /         <div class="form-check"> /             <input class="form-check-input" type="checkbox" name="RememberMe" id="rememberMe"  / /> 	  /             <label class="form-check-label small text-secondary" for="rememberMe"> /                 จ ำฉันไว้  /             </label 	> 	  /         </div> /         <a href="#" class="link-sushi small">ลมื รหสั ผ่าน?</a>
+TABLE 13: 3x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  users  | Email, Phone, Password, IsActive  | SELECT  / ตรวจสอบบัญชีและรหัสผ่าน 
+  users  | Users_ID, Role, NickName, FirstName  | SELECT นำไปเก็บใน Session 
+TABLE 14: 2x1
+  [HttpPost] 	  / public IActionResult Register(AddUserViewModel data) / { 	 	  /     if (ModelState.IsValid) /     { /         var checkEmail = (from u in _db.Users where u.Email == data.Email select  / u).FirstOrDefault(); 	 	 	  /         if (checkEmail != null) /         { /             ViewBag.Status = "Email น้มี ใี นระบบแลว้ ; /             return View(data);  /         }  /   /         User newUser = new(); 	         newUser.FirstName = data.FirstName;         newUser.LastName = data.LastName;   	          newUser.NickName = data.NickName;         newUser.Email = data.Email;         newUser.Phone = data.Phone;         if (data.BirthDate != null) /         { 	  /             newUser.BirthDate = DateOnly.FromDateTime(data.BirthDate.Value); /         }  /         newUser.Role = "Customer" ;         newUser.IsActive = true;
+          newUser.Password = data.Password;          newUser.CreatedAt = DateTime.Now; /   /         _db.Add(newUser);   /         _db.SaveChanges(); /   /         return RedirectToAction("Login", "Account", new { Email = data.Email, Status =  / "สมคั รสมาชกิ ส ำเรจ็	ยนิ ดตี อ้ นรบั + data.FirstName + " รบั ส่วนลดสมาชกิ ใหม่	ในการทานครงั้ แรก });     }  /   /     return View(data); } 
+TABLE 15: 1x1
+  <form method="post" asp-controller 	 	= "Account" asp-action="Register">  /     <div class="row g-3 mb-3"> /         <div class="col-6">             <label for="firstName" /                    class="form-label fw-semibold text-secondary small d-flex align-itemscenter gap-1">                  ช่อื /             </label>  /             <input type="text" id="firstName" name="FirstName" placeholder="ช่อื จรงิ                    asp-for="FirstName" class="form-control" />  /         </div> 	  /         <div class="col-6">             <label for="lastName"  /                    class="form-label fw-semibold text-secondary small d-flex align-itemscenter gap-1"> 	                 นามสกลุ             </label>  /             <input type="text" id="lastName" name="LastName" placeholder="นามสกลุ aspfor="LastName" 	                    class="form-control" /> /         </div > 	 	  /     </div> /     <div class="row g-3 mb-3"> /         <div class="col-6">             <label for="Nickname"  /                    class="form-label fw-semibold text-secondary small d-flex align-itemscenter gap-1">                  ช่อื เล่น /             </label>  /             <input type="text" id="nickName" name="NickName" placeholder="ช่อื เลน่ asp- / for="NickName" 	  /                    class="form-control" />         </div> 
+TABLE 16: 3x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  users  | Email  | SELECT ตรวจอีเมลซ้ำ 
+  users  | FirstName, LastName, NickName, Email,  / Phone, BirthDate, Role, Password,  / IsActive, CreatedAt  | INSERT เพิ่มสมาชิกใหม่ 
+TABLE 17: 1x1
+  public 	 IActionResult Profile() 	   / {     var id = HttpContext.Session.GetInt32("UsersId");     if (id == null) return RedirectToAction("Login"); /   /     var user = (from u in _db.Users where u.UsersId == id select u).FirstOrDefault();     if (user == null) return RedirectToAction("Login");  /   /     return View(user); } 
+TABLE 18: 1x1
+  [HttpPost 	] 	 	 	 public IActionResult Profile(User user) / { /     var id = HttpContext.Session.GetInt32("UsersId"); /     if (id == null || id != user.UsersId) return RedirectToAction("Login"); /   /     var userInDb = (from u in _db.Users where u.UsersId == user.UsersId select  / u).FirstOrDefault(); 	  /     if (userInDb == null) return RedirectToAction("Login"); /   /     userInDb.FirstName = user.FirstName;     userInDb.LastName = user.LastName;      userInDb.NickName = user.NickName;     userInDb.Phone = user.Phone; 	      userInDb.BirthDate = user.BirthDate;     userInDb.Password = user.Password; /   /     _db.SaveChanges(); 	  /     ViewBag.Status = "บนั ทกึ ขอ้ มูลเรยี บรอ้ ยแลว้ ; /      return View(userInDb); }
+TABLE 19: 3x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  users  | Users_ID, FirstName, LastName,  / NickName, Email, Phone, BirthDate,  / Password  | SELECT แสดงข้อมูล 
+  users  | FirstName, LastName, NickName, Phone, BirthDate, Password  | UPDATE บันทึกการแก้ไข 
+TABLE 20: 1x1
+  public 	 partial class Promotion 	  / { /     public int PmtId { get; set; } /   /     public string? Code { get; set; }  /   /     public string? Title { get; set; }  /   /     public string? PmtDesc { get; set; }  /   /     public string? DiscountType { get; set; }  /   /     public decimal? DiscountValue { get; set; }  /   /     public decimal? MinimumSpend { get; set; }  /   /     public decimal? MaxDiscountAmount { get; set; }  /   /     public string? ImageUrl { get; set; }  /   /     public DateTime? StartDate { get; set; }  /   /     public DateTime? EndDate { get; set; }  /   /     public int? UsageLimit { get; set; }  /   /     public int? UsedCount { get; set; }  /   /     public bool? IsActive { get; set; }  /   /     public DateTime? CreatedAt { get; set; } } 
+TABLE 21: 1x1
+  public 	 IActionResult Promotion() 	 	   / { /     var now = DateTime.Now; /     var promos = (from p in _db.Promotions                   where p.IsActive == true /                         && (p.StartDate == null || p.StartDate <= now)                         && (p.EndDate == null || p.EndDate  	>= now)                   orderby p.DiscountValue descending                   select p).ToList();  /   /     var role = HttpContext.Session.GetString("Role" );  /     if (role == "Customer" || role == "Allmight") /     { 	  /         ViewBag.Layout = "_LayoutCtm"; /     }  	 	     else /     { /         ViewBag.Layout = "_LayoutGuest";     }  /   /     var uid = HttpContext 	.Session.GetInt32("UsersId");     if (uid != null) /     { 	 	  /         var user = (from u in _db.Users where u.UsersId == uid select u).FirstOrDefault();         if (user != null && user.BirthDate != null /             && user.BirthDate.Value.Month == now.Month && user.BirthDate.Value.Day == now.Day)  	  /         { /             ViewBag.IsBirthday = true; /         }  /         var paidBefore = (from o in _db.Orders 	  /                           where o.UsersId == uid && o.Status == "Paid"                           select o).FirstOrDefault();  /         if  (paidBefore == null) 	  /         { /             ViewBag.IsNewMember = true; /         }  	 	         else /         { /             ViewBag.IsNewMember = false; /          } 	  /     } /     return View(promos); } 
+TABLE 22: 2x2
+                  <article class="pm-card" id="promo-@p.PmtId">  /                     <div class="pm-art">  /                         <img src="@imgSrc" alt="ภาพประกอบโปร /                         @if (forYou)  |  loading="lazy" /> 
+                          { 	  /                             <span class="pm-flag">คุณไดส้ ทิ ธิ์</span> /                         } 	  /                         <span class="pm-value">ลด @value</span> /                     </div> 	  /                     <h3 class="pm-name">@p.Title</h3> /                     @if  (!string.IsNullOrEmpty(p.PmtDesc))   /                     { /                         <p class="pm-desc">@p.PmtDesc</p> /                     } 	 	  /                     <ul class="pm-cond"> /                         @if ((p.MinimumSpend ?? 0) > 0) /                         { 	  /                             <li>ยอดขนั้ ต่ำ 	"N0")) บาท</li> /                         } 	  /                         @if ((p.MaxDiscountAmount ?? 0) > 0) /                         { 	  /                             <li>ลดสูงสุด	"N0")) บาท</li> /                         } 	  /                         @if (p.EndDate != null) /                         { 	  /                             <li>ใชไ้ ดถ้ งึ @p.EndDate.Value.ToString("dd/MM/yyyy")</li> /                         }  	  /                     </ul> /                     <p class="pm-code">รหสั <span>@p.Code</span></p>                 </article>  /             }    /         </div> /     </section> / } 	  / <section class="pm-broadside" aria-label="วธิ เี ลอื กโปร > |                         { 	  /                             <span class="pm-flag">คุณไดส้ ทิ ธิ์</span> /                         } 	  /                         <span class="pm-value">ลด @value</span> /                     </div> 	  /                     <h3 class="pm-name">@p.Title</h3> /                     @if  (!string.IsNullOrEmpty(p.PmtDesc))   /                     { /                         <p class="pm-desc">@p.PmtDesc</p> /                     } 	 	  /                     <ul class="pm-cond"> /                         @if ((p.MinimumSpend ?? 0) > 0) /                         { 	  /                             <li>ยอดขนั้ ต่ำ 	"N0")) บาท</li> /                         } 	  /                         @if ((p.MaxDiscountAmount ?? 0) > 0) /                         { 	  /                             <li>ลดสูงสุด	"N0")) บาท</li> /                         } 	  /                         @if (p.EndDate != null) /                         { 	  /                             <li>ใชไ้ ดถ้ งึ @p.EndDate.Value.ToString("dd/MM/yyyy")</li> /                         }  	  /                     </ul> /                     <p class="pm-code">รหสั <span>@p.Code</span></p>                 </article>  /             }    /         </div> /     </section> / } 	  / <section class="pm-broadside" aria-label="วธิ เี ลอื กโปร >
+TABLE 23: 4x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  promotions  | Code, Title, PmtDesc, DiscountType,  / DiscountValue, MinimumSpend,  / MaxDiscountAmount, ImageUrl,  / StartDate, EndDate, IsActive  | SELECT โปรที่ใช้ได้ 
+  users  | BirthDate  | SELECT ตรวจวันเกิด 
+  orders  | Users_ID, Status  | SELECT  / ตรวจว่าเคยชำระเงินหรือยัง 
+TABLE 24: 1x1
+  public 	 partial class RestaurantTable   / { /     public int TableId { get; set; } /   /     public string TableNum { get; set; } = null!;  /   /     public int? Seats { get; set; }  /   /     public bool? IsActive { get; set; }  /   /     public int? CurrentGuests { get; set; }  /   /     public DateTime? OpenedAt { get; set; } } 
+TABLE 25: 1x2
+  public 	 IActionResult Table(string id) 	 	  / { /     var table = (from t in _db.RestaurantTables /                  where t.TableNum == id && t.IsActive == true                  select t).FirstOrDefault();     if (table == null)  /     {  /         return RedirectToAction("Login", "Account", new { Status = "ไม่พบโต๊ะหมายเลข กรุณาตดิ ต่อพนักงาน });  /     }  /   /     HttpContext.Session.SetString("TableNum", table.TableNum);  /     HttpContext.Session.Remove("JoinedTable");  /   /     if (IsCustomer() == false)     {  |  + id + " 
+TABLE 26: 1x1
+  [HttpPost] 	 public IActionResult Guests(int guestCount, int otherCount) / { 	 	 	  /     if (IsCustomer() == false) return GoLogin();     var table = CurrentTable(); /     if (table == null) return RedirectToAction("Index");     if (VisitEnded(table)) return EndVisit();  /   /     if  (otherCount > 0) 	  /     { /         guestCount = otherCount; /     } 	  /     if (guestCount < 1 || guestCount > 50) /     { 	  /         return RedirectToAction("Guests", new { Status = "กรุณาเลอื กจ ำนวนคน คน });     }  /   /     if (table.CurrentGuests == null)  /     { 	  /         var now = DateTime.Now; /         table.OpenedAt = new DateTime(now.Year, now.Month, now.Day, now.Hour, now.Minute, now.Second);  	  /     } /     table.CurrentGuests = guestCount; /     _db.SaveChanges();  /   /     HttpContext.Session.SetString("JoinedTable" 	, JoinKey(table));     return RedirectToAction("Index"); } 
+TABLE 27: 3x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  restaurant_tables  | TableNum, IsActive  | SELECT ตรวจโต๊ะจาก QR Code 
+  restaurant_tables  | CurrentGuests, OpenedAt  | UPDATE เปิดโต๊ะ / แก้จำนวนคน 
+TABLE 28: 2x1
+  public 	 IActionResult Index(int? cat, string? q,  int? added, string? Status, string? Error)  / { /     if (IsCustomer() == false) return GoLogin(); /   /     var tableNum = HttpContext 	.Session.GetString("TableNum");     if (tableNum != null) /     { 	 	  /         var table = CurrentTable();         if (table == null) /         { 	 	  /             HttpContext.Session.Remove("TableNum");             tableNum = null; /         } 	         else /         { 	  /             if (VisitEnded(table)) return EndVisit(); /              if (HasJoined(table) == false) return  RedirectToAction("Guests");  /             ViewBag.Guests = table.CurrentGuests;         } /     } 	  /     if (tableNum == null) /     { 	  /         ViewBag.Tables = (from t in _db.RestaurantTables
+                            where t.IsActive ==  true 	                           orderby t.TableNum.Length, t.TableNum                           select t).ToList();     }  /   /     var categories = (from c in _db.Categories                        where c.IsActive == true                       orderby c.CatsId 	                       select c).ToList(); /   /     var menus = (from m in _db.Menus 	  /                  where (cat == null || m.CatsId == cat) /                        && (q == null || m.MenuThName.Contains(q) ||  / m.MenuEngName.Contains(q)) 	 	  /                  orderby m.CatsId, m.MenuThName                  select m).ToList(); /   /     var uid = HttpContext.Session.GetInt32("UsersId");  /     var cart = MakeCart(uid); 	  /     var reserved = ReservedStock(); /   /     var model = new List<MenuCardViewModel>();     foreach  	 (var m in menus) 	   /     {     ... /     ViewBag.Error = Error;     return View(model); } 
+TABLE 29: 2x1
+  [HttpPost 	] 	 	 	  / public IActionResult AddToCart(int menusId, int? cat, string? q) / { /     if (IsCustomer() == false) return GoLogin();     var uid = HttpContext.Session.GetInt32("UsersId"); /   /     var menu = (from m in _db.Menus where m.MenusId == menusId  	select m).FirstOrDefault();     if (menu == null || menu.IsAvailable != true) /     { 	  /         return RedirectToAction("Index", new { cat = cat, q = q, Error = "เมนูน้ปี ิดการขายแลว้ });     }  /   /     var cart = FindCart(uid); 	     if (cart == null) /     { 	   	         cart = new Order();         cart.UsersId = uid;         cart.Status = "Cart";         cart.OrderDate = DateTime.Now;         cart.TotalAmount = 0;          cart.DiscAmount = 0;         cart.NetAmount = 0; 	   /         _db.Add(cart); /         _db.SaveChanges(); /     }  /   /     var item = (from i in _db.Orderitems 	 	  /                 where i.OrdersId == cart.OrdersId && i.MenusId == menusId                 select i).FirstOrDefault();
+      if (item == null)  /     { 	 	  /         item = new Orderitem();         item.OrdersId = cart.OrdersId;         item.MenusId = menusId;  /         item.Quantity = 1; 	         item.UnitPrice = menu.Price ?? 0;         item.SubTotal = item.UnitPrice; 	  /         _db.Add(item); /     }  	 	 	     else     { /         item.Quantity = item.Quantity + 1; /         item.SubTotal = item.UnitPrice * item.Quantity; /     } 	  /     _db.SaveChanges(); /   /     return RedirectToAction("Index", "Menu", new { cat = cat, q = q, added = menusId }, "m" + menusId);  / } 
+TABLE 30: 1x1
+      @if (m.CanOrder)  /     { 	 	  /         <form method="post" asp-controller="Menu" asp-action="AddToCart" class="mi-add-wrap"> /             <input type="hidden" name="menusId" value="@m.MenusId" /> /             <input type="hidden" name ="cat" value="@cat"  />  /             <input type="hidden" name="q" value="@q" /> /             @if (added == m.MenusId) /             {  /                 <button type="submit" class="mi-add added" aria-label="เพมิ่ อกี หนึ่งจาน >เพมิ่ แลว้ @m.InCart · เพมิ่ อกี</button>  /             }  	             else /             { /                 <button type="submit" class="mi-add" aria-label="เพมิ่ ลงตะกรา้ >เพมิ่ ลงตะกรา้</button>  /             }         </form>     } 	  /     else /     { 	  /         <span class="mi-soldout">หมดแลว้</span> /     }   / </div>
+TABLE 31: 7x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  categories  | Cats_ID, Cat_ThName, IsActive  | SELECT แสดงแถบหมวดหมู่ 
+  Table  | Column ที่ใช้  | การทำงาน 
+  menus  | Menus_ID, Cats_ID, Menu_ThName,  / Menu_EngName, DescMenu, Price,  / MenuImg, IsAvailable  | SELECT แสดงการ์ดเมนู 
+  menu_ingredients, ingredients  | QtyUsed, Quantity  | SELECT  / คำนวณจำนวนจานที่ยังทำได้ 
+TABLE 32: 2x1
+  [HttpPost 	] 	 	   / public IActionResult UpdateCart(int itemId, int change) / { /     if (IsCustomer() == false) return GoLogin(); /     var uid = HttpContext.Session.GetInt32("UsersId"); /     var cart = FindCart(uid); 	  /     if (cart == null) return RedirectToAction("Cart"); /   /     var item = (from i in _db.Orderitems 	  /                 where i.OrderItemsId == itemId && i.OrdersId == cart.OrdersId                  	select  i).FirstOrDefault(); 	     if (item != null) /     { /         item.Quantity = (item.Quantity ?? 0) + change;         if  (item.Quantity <= 0)   /         { /             _db.Remove(item);
+          } 	         else /         { 	 	   /             if (item.Quantity > 50) /             { /                 item.Quantity = 50; /             } 	  /             item.SubTotal = item.UnitPrice * item.Quantity; /         } 	  /         _db.SaveChanges(); /     } 	  /     return RedirectToAction("Cart"); } 
+TABLE 33: 1x1
+  [HttpPost 	] 	 	 	  / public IActionResult PlaceOrder() / { /     if (IsCustomer() == false) return GoLogin();     var uid = HttpContext.Session.GetInt32("UsersId"); /   /     var table = CurrentTable();  /     if  (table == null) 	  /     { /         return RedirectToAction("Cart", new { Error = "กรุณาสแกน	ทโ่ี ต๊ะก่อนสงั่ อาหาร }); /     } 	  /     if (VisitEnded(table)) return EndVisit(); /     if (HasJoined(table) == false) return RedirectToAction("Guests");  /   /     var cart = FindCart(uid); 	     if (cart == null) /     { 	  /         return RedirectToAction("Cart", new { Error = "ยงั ไม่มรี ายการในตะกรา้ }); /     }  /     var items = (from i in _db.Orderitems where i.OrdersId == cart.OrdersId select i).ToList();     if (items.Count == 0)  /     { 	  /         return RedirectToAction("Cart", new { Error = "ยงั ไม่มรี ายการในตะกรา้ });     }  /   /     var reserved = ReservedStock();     ...  /   /     return RedirectToAction("Status", new { Status = "ส่งออเดอร์ + cart.OrdersId + " เขา้ ครวั แลว้ + total.ToString("N2") + " บาท }); } 
+TABLE 34: 4x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  orderitems  | OrderItems_ID, Quantity, SubTotal, Note  | SELECT / UPDATE / DELETE แก้ตะกร้า 
+  menu_ingredients, ingredients  | QtyUsed, Quantity  | SELECT ตรวจวัตถุดิบก่อนสั่ง 
+  orders  | Status, TableNum, GuestCount,  / OrderDate, TotalAmount, NetAmount  | UPDATE เปลี่ยน Cart เป็น Pending 
+TABLE 35: 1x1
+  public 	 class OrderViewModel 	 	  / {     public int OrdersId { get; set; }     public string? OrderCode { get; set; } /     public int? UsersId { get; set; } 	 	  /     public string CustomerName { get; set; } = "";     public string? TableNum { get; set; }     public DateTime? OrderDate { get; set  ; } 	      public DateTime? PaidAt { get; set; }     public string? Status { get; set; }     public string StatusText { get; set; } = "";     public string BadgeClass { get; set; } = ""; /     public decimal Total { get; set; }    	 	     public decimal Discount { get; set; }     public decimal Net { get; set; }     public string? PmtCode { get; set; }     public string? CancelReason { get; set; } /     public List<OrderItemViewModel> Items { get; set; } = new List<OrderItemViewModel>(); / } 
+TABLE 36: 2x1
+  public IActionResult Status(string? Status, string? Error)  / { 	  /     if (IsCustomer() == false) return GoLogin(); /   /     var uid = HttpContext.Session.GetInt32("UsersId"); 	     var tableNum = HttpContext.Session.GetString("TableNum"); /   /     var orders = (from o in _db.Orders 	                   where (o.UsersId == uid || (tableNum != null && o.TableNum == tableNum))                         && (o.Status == "Pending" || o.Status == "Cooking" || o.Status ==  / "Served") 	 	                   orderby o.OrderDate descending                   select o).ToList(); /   /     var model = new List<OrderViewModel>();     decimal tableTotal = 0;      foreach (var o in orders)     { 
+          model.Add(MakeOrderView(o)); 	  /         tableTotal = tableTotal + (o.TotalAmount ?? 0);     }  /   /     var cancelled = new List<OrderViewModel 	>();      var table = CurrentTable(); /     if (table != null && table.OpenedAt != null) /     { 	  /         var cancelledOrders = (from o in _db.Orders /                                where o.TableNum == table.TableNum && o.Status == "Cancelled"  / && o.OrderDate >= table.OpenedAt 	  /                                orderby o.OrderDate descending                                select o).ToList();         foreach 	 (var o in cancelledOrders)   /         { /             cancelled.Add(MakeOrderView(o)); /         } 	  /         ViewBag.Guests = table.CurrentGuests;     }  /   /     ViewBag.Cancelled = cancelled;   /     ViewBag.TableTotal = tableTotal; /     ViewBag.UsersId = uid; 	  /     ViewBag.TableNum = tableNum; /     ViewBag.Status = Status; 	      ViewBag.Error = Error;     return View(model); } 
+TABLE 37: 1x1
+  [HttpPost] 	 public IActionResult Cancel(int id) / { 	  /     if (IsCustomer() == false) return GoLogin();     var uid = HttpContext.Session.GetInt32("UsersId");  /   /     var order = (from o in _db.Orders where o.OrdersId == id && o.UsersId == uid select  / o).FirstOrDefault(); 	     if (order != null && order.Status == "Pending") /     { 	 	 	         order.Status = "Cancelled";         order.NetAmount = 0; /         order.CancelReason = "ลูกคา้ ยกเลกิ ; /         _db.SaveChanges(); 	         return RedirectToAction("Status", new { Status = "ยกเลกิ ออเดอร์ + id + " แลว้ }); /     } 	  /     return RedirectToAction("Status", new { Error = "ยกเลกิ ไม่ได้ เพราะครวั รบั ออเดอรไ์ ปแลว้ }); / } 
+TABLE 38: 1x1
+  { 	  /     step1 = "now"; / } 	  / else if (o.Status == "Cooking") / { 	  /     step2 = "now"; / } 	  / else / { 	   /     step2 = "done";     step3 = "done"; / } 
+TABLE 39: 1x1
+  @if  (mine && o.Status == "Pending") 	  / { /     <form method="post" asp-controller="Menu" asp-action="Cancel" asp-route-id="@o.OrdersId"           onsubmit="return confirm('ยนื ยนั ยกเลกิ ออเดอรน์ ้ี	>  /         <button class="btn btn-sm btn-outline-danger">ยกเลกิ ออเดอร์</button>      </form>  / }
+TABLE 40: 4x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  orders  | Users_ID, TableNum, Status, OrderDate, TotalAmount  | SELECT ออเดอร์ที่ยังไม่ชำระ 
+  orderitems, menus  | Quantity, SubTotal, Note, ItemStatus,  / Menu_ThName  | SELECT รายการในออเดอร์ 
+  orders  | Status, NetAmount, CancelReason  | UPDATE ยกเลิกออเดอร์ 
+TABLE 41: 1x1
+  public 	 IActionResult History() 	 	  / { /     if (IsCustomer() == false) return GoLogin();     var uid = HttpContext.Session.GetInt32("UsersId"); /   /     var orders = (from o in _db.Orders 	  /                   where o.UsersId == uid && o.Status != "Cart"                   orderby o.OrderDate  descending                   select o).ToList(); /   /     var model = new List<OrderViewModel>();  /     decimal spent = 0;  	     decimal saved = 0;     foreach (var o in orders) /     { 	  /         model.Add(MakeOrderView(o));         if (o.Status == "Paid")  /         { 	   /             spent = spent + (o.NetAmount ?? 0);             saved = saved + (o.DiscAmount ?? 0);         }  /     } 	   /     ViewBag.Spent = spent;     ViewBag.Saved = saved;      return View(model);  / }
+TABLE 42: 2x1
+  @foreach 	 (var o in Model) 	  / { /     <div class="accordion-item border-0 shadow-sm rounded-4 mb-2 overflow-hidden">         <h2 class="accordion-header">  /             <button class="accordion-button collapsed" type="button" data-bstoggle="collapse" data-bs-target="#h@(o.OrdersId)">  /                 <div class="d-flex w-100 justify-content-between align-items-center me-2 flex-wrap gap-1">   /                     <div> /                         <b>#@o.OrdersId</b> 
+                          <small class="text-secondary ms -1">  /                             @if (o.OrderDate != null) /                             { 	  /                                 <span>@o.OrderDate.Value.ToString("dd/MM/yyyy HH:mm")</span> /                             } 	  /                             · โต๊ะ @o.TableNum /                         </small>  /                     </div> 	 	  /                     <div class="d-flex align-items-center gap-2"> /                         <span class="badge @o.BadgeClass">@o.StatusText</span> /                         <b> @o.Net.ToString("N2")</b>  /                     < /div >  /                 </div> /             </button>         </h2>  /         <div id="h@(o.OrdersId)" class="accordion-collapse collapse" data-bsparent="#historyList">  /             <div class="accordion-body pt-0"> 	  /                 <table class="table table-sm mb-2">
+TABLE 43: 3x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  orders  | Users_ID, Status, OrderDate, NetAmount, DiscAmount, PmtCode  | SELECT ประวัติและยอดรวม 
+  orderitems, menus  | Quantity, SubTotal, Menu_ThName  | SELECT  / รายการในแต่ละออเดอร์ 
+TABLE 44: 1x1
+  public 	 IActionResult Index(string? Status, string? Error) 	  / { /     if (IsChef() == false) return RedirectToAction("Login", "Account"); /   /     var orders = (from o in _db.Orders   	  /                   where o.Status == "Pending" || o.Status == "Cooking"                   orderby o.OrderDate                   select o).ToList(); /   /     var  model = new   List<OrderViewModel 	  >();     int pending = 0;     int cooking = 0; /     foreach (var o in orders) /     { /         model.Add(MakeOrderView(o));         if (o.Status == "Pending") /         {  	 	  /             pending = pending + 1; /         }         else /         {  	  /             cooking = cooking + 1; /         }     }     ...  /     ViewBag.Error = Error; 	     return View(model); } 
+TABLE 45: 1x1
+  [HttpPost] 	  / public IActionResult Start(int id) / { 	  /     if (IsChef() == false) return RedirectToAction("Login", "Account"); /   /     var order = (from o in _db.Orders where o.OrdersId == id  	select o).FirstOrDefault();     if (order != null && order.Status == "Pending") /     { 	 	         order.Status = "Cooking"; /         _db.SaveChanges(); /     } 	  /     return RedirectToAction("Index");
+TABLE 46: 1x1
+  [HttpPost] 	  / public IActionResult Done(int id) / { 	  /     if (IsChef() == false) return RedirectToAction("Login", "Account"); /   /     var order = (from o in _db.Orders where o.OrdersId == id select o).FirstOrDefault();     if  (order == null || (order.Status !=  "Pending" && order.Status != "Cooking"))  /     { /         return RedirectToAction("Index");     }  /   /     var items = (from i in _db.Orderitems where i.OrdersId == id select i).ToList();     foreach 	 (var item in items) 	  /     { /         if (item.ItemStatus == "Cancelled") /         { 	  /             continue; /         }  /         var recipe = (from r in _db.MenuIngredients where r.MenusId == item.MenusId select r).ToList();         foreach (var r in recipe)  /         {  /             var ing = (from g in _db.Ingredients where g.IngId == r.IngId select g).FirstOrDefault();             if (ing == null)  /             {  	 	                 continue; /             } /             decimal left = (ing.Quantity ?? 0) - r.QtyUsed * (item.Quantity ?? 0);             if  (left < 0)   /             { /                 left = 0; /              } 	  /             ing.Quantity = left; /         } /     } 	 	  /     order.Status = "Served";     _db.SaveChanges();     return RedirectToAction("Index", new { Status = "ออเดอร์ + id + " โต๊ะ + order.TableNum +  / " เสรจ็ แลว้ }); } 
+TABLE 47: 1x1
+      <div class="d-flex gap-2 mt-3 ">  /         @if (isCooking == false)         {  /             <form method="post" asp-controller="Kitchen" asp-action="Start" asp-routeid="@o.OrdersId" class="flex-fill">  /                 <button class="btn btn-outline-primary w-100 fw-semibold"> เรมิ่ ท ำ</button>  /             </form>         }  /         <form method="post" asp-controller="Kitchen" asp-action="Done" asp-routeid="@o.OrdersId" class="flex-fill"> 	  /             <button class="btn btn-success w-100 fw-semibold"> เสรจ็ สน้ิ</button>         </form> 
+TABLE 48: 5x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  orders  | Orders_ID, TableNum, OrderDate, Status  | SELECT / UPDATE เปลี่ยนสถานะ 
+  orderitems  | Quantity, Note, ItemStatus, CancelReason  | SELECT / UPDATE ยกเลิกรายการ 
+  menu_ingredients  | Menus_ID, Ing_ID, QtyUsed  | SELECT สูตรอาหาร 
+  ingredients  | Quantity  | UPDATE ตัดสต็อกเมื่อทำเสร็จ 
+TABLE 49: 1x1
+  public 	 IActionResult CancelItem(int id) 	  / { /     if (IsChef() == false) return RedirectToAction("Login", "Account"); /   /     var item = (from i in _db.Orderitems where i.OrderItemsId == id select  / i).FirstOrDefault(); 	  /     if (item == null) return RedirectToAction("Index"); /     var order = (from o in _db.Orders where o.OrdersId == item.OrdersId select o).FirstOrDefault();  /     var menu = (from m in _db.Menus where m.MenusId == item.MenusId select m).FirstOrDefault();  /   /     string menuName = "-";  /     if  (menu != null) 	  /     { /         menuName = menu.MenuThName ?? "-"; /     } 	  /     string tableNum = "-"; /     if  (order != null) 	  /     { /         tableNum = order.TableNum ?? "-";     }  /   /     ViewBag.Mode = "item" 	; 	 	  /     ViewBag.Id = id; /     ViewBag.Name = item.Quantity + "× " + menuName; /     ViewBag.TableNum = tableNum;     return View("Cancel"); } 
+TABLE 50: 1x1
+    /     var item = (from i in _db.Orderitems where i.OrderItemsId == id select  / i).FirstOrDefault(); 	  /     if (item == null || item.ItemStatus == "Cancelled") return RedirectToAction("Index"); /   /     var order = (from o in _db.Orders where o.OrdersId == item.OrdersId select o).FirstOrDefault();     if (order == null || (order.Status != "Pending" && order.Status != "Cooking"))  /     { 	  /         return RedirectToAction("Index", new { Error = "ยกเลกิ ไม่ได้ ออเดอรน์ ้ไี ม่ไดอ้ ยใู่ นครวั แลว้ });     }  /   /     item.ItemStatus = "Cancelled";  /     item.CancelledBy =  	"Chef"; 	 	  /     if (string.IsNullOrWhiteSpace(reason)) /     {         item.CancelReason = "วตั ถุดบิ หมด ; /     }  	 	     else     { /         item.CancelReason = reason.Trim();     }  /   /     var menu = (from m in _db.Menus where m.MenusId == item.MenusId select m).FirstOrDefault();     string menuName = "-";  /     if (menu != null)  /     { 	  /         menuName = menu.MenuThName ?? "-";         if (closeMenu)  /         { 	  /             menu.IsAvailable = false; /          }  /     } /   / ...  	  /     } /     return RedirectToAction("Index", new { Status = message }); / } 
+TABLE 51: 2x1
+  [HttpPost 	] 	 	  / public IActionResult CancelOrder(int id, string? reason) / { /     if (IsChef() == false) return RedirectToAction("Login", "Account"); /   /     var order = (from o in _db.Orders where o.OrdersId == id select o).FirstOrDefault(); 	     if (order == null || (order.Status != "Pending" && order.Status != "Cooking")) /     { 	  /         return RedirectToAction("Index");     }  /   /     string why = "ครวั ไม่สามารถท ำได้ ;  /     if (string.IsNullOrWhiteSpace(reason) == false)  /     { 	  /         why = reason.Trim(); /     }  /  
+      var items = (from i in _db.Orderitems where i.OrdersId == id select i).ToList();     foreach 	 (var it in items) 	  /     { /         if (it.ItemStatus != "Cancelled") /         { 	 	  /             it.ItemStatus = "Cancelled";             it.CancelReason = why;             it.CancelledBy = "Chef";  /          } 	   /     } /     _db.SaveChanges(); /     RecalcOrder(order);     order.CancelReason = why;     _db.SaveChanges();  /     return RedirectToAction("Index", new { Status = "ยกเลกิ ออเดอร์ + id + " โต๊ะ + order.TableNum + " แลว้	 + why + ")" }); } 
+TABLE 52: 1x1
+  @if (mode == "item") {  /     <form method="post" asp-controller="Kitchen" asp-action="CancelItem" asp-routeid="@ViewBag.Id">  /         <label class="form-label small fw-semibold">เหตุผล	ลกู คา้ จะเหน็ </label>  /         <select name="reason" class="form-select mb-3">  /             <option>วตั ถุดบิ หมด</option>  /             <option>เมนูน้ที ำไม่ไดช้ วั่ คราว</option>  /             <option>อุปกรณ์ครวั ขดั ขอ้ ง</option>  /             <option>ลูกคา้ ขอยกเลกิ</option>  /         </select> 	  /         <div class="form-check mb-3"> /             <input class="form-check-input" type="checkbox" name="closeMenu" value="true"  / id="closeMenu" /> 	  /             <label class="form-check-label" for="closeMenu">ปิดขายเมนูน้ดี ว้ ย	ลกู คา้ คนอ่นื จะสงั่ ไม่ได้ </label> /         </div> 	  /         <div class="d-flex gap-2"> /             <a asp-controller="Kitchen" asp-action="Index" class="btn btn-light flexfill">ไม่ยกเลกิ</a>  /             <button class="btn btn-danger flex-fill">ยนื ยนั ยกเลกิ</button>         </div >     </form> / } 	  / else {  /     <form method="post" asp-controller="Kitchen" asp-action="CancelOrder" asp-routeid="@ViewBag.Id"> 	  /         <label class="form-label small fw-semibold">เหตุผล	ลกู คา้ จะเหน็ </label> /         <select name="reason" class= "form-select mb-3">  /             <option>วตั ถุดบิ หมด</option> /             <option>เมนูน้ที ำไม่ไดช้ วั่ คราว</option>  /             <option>อุปกรณ์ครวั ขดั ขอ้ ง</option>  /             <option>ลูกคา้ ขอยกเลกิ</option>  /         </select> 	  /         <div class="d-flex gap-2"> /             <a asp-controller="Kitchen" asp-action="Index" class="btn btn-light flexfill">ไม่ยกเลกิ</a>  /             <button class="btn btn-danger flex-fill">ยนื ยนั ยกเลกิ ทงั้ ออเดอร์</button>  /         </div> 
+TABLE 53: 4x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  orderitems  | OrderItems_ID, Quantity, ItemStatus, CancelReason, CancelledBy  | SELECT / UPDATE ยกเลิกรายการ 
+  orders  | Orders_ID, TableNum, Status,  / TotalAmount, NetAmount,  / CancelReason  | SELECT / UPDATE คำนวณยอดใหม่ 
+  menus  | Menu_ThName, IsAvailable  | SELECT / UPDATE ปิดขายเมนู 
+TABLE 54: 1x1
+  public 	 class BillViewModel 	 	  / { /     public string TableNum { get; set; } = ""; /     public List<OrderViewModel> Orders { get; set; } = new List<OrderViewModel>();     public List<BillLine> Lines { get ;  set; } = new List<BillLine>();  	     public List<string> Customers { get; set; } = new List<string>();     public int Guests { get; set; }     public decimal Total { get; set; } /     public List<PromoOption> Promos { get; set; } = new List<PromoOption>();     public string? SelectedCode { get; set ; }     public decimal Discount { get; set; }     public decimal Net { get; set; } 	     public bool HasUnserved { get; set; } } 
+TABLE 55: 1x1
+  public 	 IActionResult Bill(string id, int? guests, string? pmt, string? Status,  	string? Error)  / { /     if (IsCashier() == false) return RedirectToAction("Login", "Account"); /   /     var bill = BuildBill(id, guests, pmt);  /     if  (bill == null) 	  /     {         return RedirectToAction("Index", new { Status = "โต๊ะ + id + " ไม่มยี อดคา้ งชำ ระ }); /     } 	   /     ViewBag.Status = Status;     ViewBag.Error = Error;
+TABLE 56: 1x1
+  [HttpPost]  / public IActionResult Pay(string tableNum, int guests, string? pmtCode, string paymentMethod, decimal? cashReceived)  / { 	  /     if (IsCashier() == false) return RedirectToAction("Login", "Account"); /   /     string pmt = "NONE";  /     if (string.IsNullOrEmpty(pmtCode) == false)  /     { 	  /         pmt = pmtCode; /     }  /   /     var bill = BuildBill(tableNum, guests, pmt); 	     if (bill == null) /     { 	  /         return RedirectToAction("Index", new { Status = "โต๊ะ + tableNum + " ไมม่ ยี อดคา้ งช ำระ }); /     } 	  /     if (bill.Total <= 0) /     { 	  /         return RedirectToAction("Bill", new { id = tableNum, Error = "บลิ น้ไี มม่ รี ายการทต่ี อ้ งช ำระ }); /     } 	  /     if (bill.HasUnserved) /     {  /         return RedirectToAction("Bill", new { id = tableNum, guests = guests, pmt = pmt,  / Error = "ยงั มอี อเดอรท์ ค่ี รวั ทำ ไมเ่ สรจ็ รอครวั เสริ ฟ์ ใหค้ รบก่อน หรอื ลบรายการทล่ี กู คา้ ไม่เอาแลว้ });  /     }  /   /     decimal cash = cashReceived ?? 0; 	  /     if (paymentMethod == "Cash" && cash < bill.Net) /     {  /         return RedirectToAction("Bill", new { id = tableNum, guests = guests, pmt = pmt,  / Error = "รบั เงนิ สดไม่พอกบั ยอดสุทธิ });  /     }  /   /     var orders = OpenOrders(tableNum);     var now = DateTime.Now; 	  /     int firstId = orders[0].OrdersId;     foreach (var o in orders)  /     { 	 	  /         if (o.OrdersId < firstId) /         {             firstId = o.OrdersId;         }          ... /     } 	  /     return RedirectToAction("Receipt", new { id = receipt }); / } 
+TABLE 57: 1x1
+  <form method="post" asp-controller="Cashier" asp-action="Pay" class ="mt-3"       onsubmit="return confirm('ยนื ยนั รบั ช ำระเงนิ โต๊ะ	>     <input type="hidden" name="tableNum" value="@Model.TableNum"  /> 	  /     <input type="hidden" name="guests" value="@Model.Guests" /> /     <input type="hidden" name="pmtCode" value="@Model.SelectedCode" /> /     <label class="form-label small fw-semibold">วธิ ชี ำระเงนิ</label>  /     <div class="row g-2 mb-3 pay-method">  /         <div class="col-4"><input type="radio" name="paymentMethod" id="pmCash" value="Cash" checked /><label for="pmCash"> เงนิ สด</label></div>  /         <div class="col-4"><input type="radio" name="paymentMethod" id="pmQr" value="PromptPay" /><label for="pmQr"> พรอ้ มเพย์</label></div>  /         <div class="col-4"><input type="radio" name="paymentMethod" id="pmCard" value="Card" /><label for="pmCard"> บตั ร</label></div>  /     </div> 	 	  /     <div class="mb-3"> /         <label class="form-label small fw-semibold">รบั เงนิ มา	กรอกเฉพาะเงนิ สด </label> /         <input type="number" step="0.01" min="0" name="cashReceived" class="form-control form-control-lg"  /                 / value="@Math.Ceiling(Model.Net).ToString(System.Globalization.CultureInfo.InvariantCulture)"  / /> 	  /         <small class="text-secondary">เงนิ ทอนจะแสดงในหน้าใบเสรจ็</small>
+TABLE 58: 5x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  restaurant_tables  | TableNum, Seats, CurrentGuests, OpenedAt  | SELECT / UPDATE  / ปิดโต๊ะหลังจ่าย 
+  orders  | Status, TotalAmount, DiscAmount,  / NetAmount, PmtCode, PaymentMethod,  / PaidAt, OrderCode  | SELECT / UPDATE รับชำระ 
+  promotions  | Code, DiscountType, DiscountValue, MinimumSpend, UsedCount  | SELECT / UPDATE คำนวณและนับการใช้โปร 
+  users  | BirthDate  | SELECT  / ตรวจโปรวันเกิดและสมาชิกใหม่ 
+TABLE 59: 1x1
+  public 	 IActionResult RemoveItem(int id) 	  / { /     if (IsCashier() == false) return RedirectToAction("Login", "Account"); /   /     var item = (from i in _db.Orderitems where i.OrderItemsId == id select  / i).FirstOrDefault(); 	  /     if (item == null) return RedirectToAction("Index"); /     var order = (from o in _db.Orders where o.OrdersId == item.OrdersId select o).FirstOrDefault();  /     var menu = (from m in _db.Menus where m.MenusId == item.MenusId select m).FirstOrDefault();  /   /     string menuName =  "-";     if (menu != null) /     {  	 	 	  /         menuName = menu.MenuThName ?? "-"; /     } /     ViewBag.Id = id; /     ViewBag.Name = menuName + " ×" + item.Quantity; /     if  (order != null) 	  /     { /         ViewBag.TableNum = order.TableNum; /     } 	  /     return View(); / } 
+TABLE 60: 2x1
+  [HttpPost 	] 	 	  / public IActionResult RemoveItem(int id, string? reason) / {     if (IsCashier() == false) return RedirectToAction("Login", "Account"); /   /     var item = (from i in _db.Orderitems where i.OrderItemsId == id select  / i).FirstOrDefault(); 	  /     if (item == null) return RedirectToAction("Index"); /     var order = (from o in _db.Orders where o.OrdersId == item.OrdersId select  / o).FirstOrDefault(); 	  /     if (order == null) return RedirectToAction("Index");
+    /     bool isOpen = order.Status == "Pending" || order.Status == "Cooking" || order.Status ==  / "Served" ; 	  /     if (isOpen == false || item.ItemStatus == "Cancelled") /     { /         return RedirectToAction("Bill", new { id = order.TableNum, Error = "ลบรายการน้ไี ม่ได้	บลิ ช ำระแลว้ หรอื ถูกยกเลกิ ไปแลว้ });  /     }  /   /     item.ItemStatus = "Cancelled";     item.CancelledBy =  	"Cashier"; 	      if (string.IsNullOrWhiteSpace(reason)) /     { /         item.CancelReason = "เคาน์เตอรล์ บรายการ ; /     }  	 	     else     { /         item.CancelReason = reason.Trim(); /     } 	  /     _db.SaveChanges(); /   /     RecalcOrder(order);  /     if (order.Status == "Cancelled")  /     { 	  /         order.CancelReason = "เคาน์เตอรล์ บทุกรายการ ; /     } 	  /     _db.SaveChanges(); /   /     var menu = (from m in _db.Menus where m.MenusId == item.MenusId select m).FirstOrDefault(); 	  /     string menuName = "-"; /     if  (menu != null) 	  /     { /         menuName = menu.MenuThName ?? "-"; /     }     string message = "ลบ + menuName + " ×" + item.Quantity + " ออกจากบลิ แลว้	 + item.CancelReason + ")";  /   /     var stillOpen = OpenOrders(order.TableNum ??  	"");     if (stillOpen.Count == 0) /     { 	  /         return RedirectToAction("Index", new { Status = message }); /     } 	  /     return RedirectToAction("Bill", new { id = order.TableNum, Status = message }); / } 
+TABLE 61: 4x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  orderitems  | OrderItems_ID, Menus_ID, Quantity,  / ItemStatus, CancelReason, CancelledBy  | SELECT / UPDATE ลบรายการ 
+  orders  | Status, TableNum, TotalAmount, NetAmount, CancelReason  | SELECT / UPDATE คำนวณยอดใหม่ 
+  menus  | Menu_ThName  | SELECT แสดงชื่อเมนู 
+TABLE 62: 2x2
+  [HttpPost 	] 	 	  / public IActionResult Refund(string code, string? reason) / { /     if (IsCashierOrAdmin() == false) return RedirectToAction("Login", "Account"); /   /     if (string.IsNullOrWhiteSpace(reason))  /     { 	  /         return RedirectToAction("Receipt", new { id = code, Error = "กรุณาระบุเหตุผลการคนื เงนิ });     }  /   /     var orders = (from o in _db.Orders where o.OrderCode == code && o.Status == "Paid" select  / o).ToList(); 	  /     if (orders.Count == 0) /     { 	  /         return RedirectToAction("Receipt", new { id = code, Error = "ไม่พบบลิ หรอื บลิ น้คี นื เงนิ ไปแลว้ });     }  /   /     string by = HttpContext.Session.GetString("NickName") ?? "";     var now = DateTime.Now;       decimal refundTotal = 0;     foreach (var o in orders) /     {  /         o.Status = "Refunded" ; 	  /         o.RefundedAt = now; /         o.CancelReason = reason.Trim() + " (โดย + by + ")";          refundTotal = refundTotal + (o.NetAmount ?? 0);  /     } /   /     var pmt = orders[0].PmtCode;  /     if  (pmt != null) 	 	  /     { /         var promo = (from p in _db.Promotions where p.Code == pmt select p).FirstOrDefault();         if (promo != null && (promo.UsedCount ?? 0) > 0) /         { 	  /             promo.UsedCount = promo.UsedCount - 1; /          }  /     } | [HttpPost 	] 	 	  / public IActionResult Refund(string code, string? reason) / { /     if (IsCashierOrAdmin() == false) return RedirectToAction("Login", "Account"); /   /     if (string.IsNullOrWhiteSpace(reason))  /     { 	  /         return RedirectToAction("Receipt", new { id = code, Error = "กรุณาระบุเหตุผลการคนื เงนิ });     }  /   /     var orders = (from o in _db.Orders where o.OrderCode == code && o.Status == "Paid" select  / o).ToList(); 	  /     if (orders.Count == 0) /     { 	  /         return RedirectToAction("Receipt", new { id = code, Error = "ไม่พบบลิ หรอื บลิ น้คี นื เงนิ ไปแลว้ });     }  /   /     string by = HttpContext.Session.GetString("NickName") ?? "";     var now = DateTime.Now;       decimal refundTotal = 0;     foreach (var o in orders) /     {  /         o.Status = "Refunded" ; 	  /         o.RefundedAt = now; /         o.CancelReason = reason.Trim() + " (โดย + by + ")";          refundTotal = refundTotal + (o.NetAmount ?? 0);  /     } /   /     var pmt = orders[0].PmtCode;  /     if  (pmt != null) 	 	  /     { /         var promo = (from p in _db.Promotions where p.Code == pmt select p).FirstOrDefault();         if (promo != null && (promo.UsedCount ?? 0) > 0) /         { 	  /             promo.UsedCount = promo.UsedCount - 1; /          }  /     }
+    /     _db.SaveChanges();  /     return RedirectToAction("Receipt", new { id = code, Status = "คนื เงนิ บลิ + refundTotal.ToString 	("N2") }); } |  + code + " เรยี บรอ้ ย	 
+TABLE 63: 1x1
+          <h2 class="h6 fw-bold text-danger"> ยกเลกิ บลิ	คนื เงนิ</h2>  /         <form method="post" asp-controller="Cashier" asp-action="Refund"               onsubmit="return confirm('ยนื ยนั คนื เงนิ บลิ	ท ำยอ้ นกลบั ไมไ่ ด้ >  /             <input type="hidden" name="code" value="@ViewBag.Code" />  /             <p class="small mb-2">ยอดคนื <b class="textdanger"> @Model.Net.ToString("N2")</b></p>  /             <input name="reason" class="form-control mb-2" required placeholder="เหตุผล เช่น คดิ เงนิ ผดิ	ลูกคา้ รอ้ งเรยี น maxlength="200" />  /             <small class="text-secondary d-block mb-2">ยอดบลิ น้จี ะไม่ถูกนับในยอดขาย และคนื สทิ ธโิ์ปรโมชนั่ ทใ่ี ช้</small>  /             <button class="btn btn-outline-danger w-100">ยนื ยนั คนื เงนิ</button>         </form 	>  /     </div> / </div> 
+TABLE 64: 3x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  orders  | OrderCode, Status, NetAmount,  / PmtCode, RefundedAt, CancelReason  | SELECT / UPDATE เปลี่ยนเป็น Refunded 
+  promotions  | Code, UsedCount  | SELECT / UPDATE  / คืนสิทธิ์โปร 
+TABLE 65: 1x1
+  public 	 class DashboardViewModel 	  / { /     public decimal TodaySales { get; set; }     public int TodayBills { get; set; }     public decimal MonthSales { get; set ; } 	     public int MonthBills { get; set; }     public decimal MonthDiscount { get; set; } /     public decimal AvgBill { get; set; }   	 	     public int ActiveOrders { get; set; }     public int OpenTables { get; set; } /     public List<DailySales> Last7Days { get; set; } = new List<DailySales>();     public List<TopMenu> TopMenus { get; set; } = new List<TopMenu>();     public List<Ingredient> LowStock { get; set; } = new List<Ingredient>();      public List<Promotion> Promotions { get; set; } = new List<Promotion>();      public List<Order> RecentPaid { get; set; } = new List<Order>(); }
+TABLE 66: 2x1
+  public 	 IActionResult Dashboard() 	  / { /     if (IsAdmin() == false) return GoLogin(); /   /     var today = DateTime.Today; 	  /     var monthStart = new DateTime(today.Year, today.Month, 1);     var  startDate = monthStart; 	      if (today.AddDays(-6) < monthStart) /     { /         startDate = today.AddDays(-6);     }  /   /     var paid = (from o in _db.Orders 	  /                 where o.Status == "Paid" && o.PaidAt >= startDate                 orderby o.PaidAt descending                 select o).ToList();  /   /     DashboardViewModel vm = new(); 	      var todayCodes = new List<string>();     var monthCodes = new List<string>();     foreach (var o in paid) 
+      { 	 	  /         string code = o.OrderCode ?? "";         if (o.PaidAt >= today) /         { 	  /             vm.TodaySales = vm.TodaySales + (o.NetAmount ?? 0);             if  (todayCodes.Contains(code) ==  	false)  /             { /                 todayCodes.Add(code); /              } 	  /         } /         if (o.PaidAt >= monthStart) /         { 	 	  /             vm.MonthSales = vm.MonthSales + (o.NetAmount ?? 0);             vm.MonthDiscount = vm.MonthDiscount + (o.DiscAmount ?? 0);             if  (monthCodes.Contains(code) ==  	false)  /             { /                 monthCodes.Add(code); /              	 } 	 	   /         }     } /     vm.TodayBills = todayCodes.Count;     vm.MonthBills = monthCodes.Count;     if (vm.MonthBills > 0) /     ... 	  /     ViewBag.MaxTop = maxTop;      return View(vm);  / }
+TABLE 67: 1x1
+  <div class="row g-3 mb-4"> 	  /     <div class="col-6 col-xl-3"> /         <div class="stat-card shadow-sm"> 	  /             <div class="stat-label">ยอดขายวนั น้ี</div> /             <div class="stat-value"> @Model.TodaySales.ToString( 	"N0")</div>             <div class="stat-sub">@Model.TodayBills บลิ</div> /         </div>  /     </div> 	  /     <div class="col-6 col-xl-3"> /         <div class="stat-card shadow-sm"> 	  /             <div class="stat-label">ยอดขายเดอื นน้ี</div> /             <div class="stat-value"> @Model.MonthSales.ToString("N0")</div>  /             <div class="stat-sub">@Model.MonthBills บลิ	เฉลยี่ / @Model.AvgBill.ToString("N0")/บลิ</div>  /         </div > 	 	  /     </div> /     <div class="col-6 col-xl-3"> /         <div class="stat-card shadow-sm"> /             <div class="stat-label">ส่วนลดทใ่ี หไ้ ป	เดอื นน้ี </div>  /             <div class="stat-value"> @Model.MonthDiscount.ToString("N0")</div>             <div class="stat-sub">จากโปรโมชนั่ ทงั้ หมด</div>  /         </div > 	 	  /     </div> /     <div class="col-6 col-xl-3"> /         <div class="stat-card shadow-sm"> /             <div class="stat-label">ตอนน้ใี นรา้ น</div>  /             <div class="stat-value">@Model.OpenTables <small class="fs-6 textsecondary">โต๊ะ</small></div>  /             <div class="stat-sub">ครวั คา้ ง @Model.ActiveOrders ออเดอร์</div>         </div >  /     </div> / </div> 
+TABLE 68: 6x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  orders  | Status, PaidAt, NetAmount, DiscAmount, OrderCode  | SELECT  / ยอดขายและจำนวนบิล 
+  orderitems, menus  | Menus_ID, Quantity, SubTotal,  / Menu_ThName  | SELECT เมนูขายดี 
+  ingredients  | Quantity, MinimumThreshold  | SELECT วัตถุดิบใกล้หมด 
+  promotions  | Title, UsedCount  | SELECT การใช้โปร 
+TABLE 69: 1x1
+  public 	 class MenuFormViewModel 	   / {     public int MenusId { get; set; }     public int? CatsId { get; set; }     public string? MenuThName { get; set; }       public string? MenuEngName { get; set; }     public string? DescMenu { get; set; }     public decimal? Price { get; set; }   /     public string? MenuImg { get; set; } /     public bool IsAvailable { get; set; } = true ; 	     public IFormFile? ImageFile { get; set; } /     public List<RecipeLine> Recipe { get; set; } = new List<RecipeLine>(); / } 
+TABLE 70: 2x2
+  [HttpPost 	] 	 	  / public IActionResult AddMenu(MenuFormViewModel data) / { /     if (IsAdmin() == false) return GoLogin(); /   /     if (string.IsNullOrWhiteSpace(data.MenuThName) || data.Price == null || data.Price < 0)  /     { 	  /         ViewBag.Status = "กรุณากรอกช่อื เมนู	ไทย	และราคาใหถ้ ูกตอ้ ง ; /         LoadMenuFormData(); 	 	  /         ViewBag.IsEdit = false;         return View("MenuForm", data);     }  /   /     Menu m = new(); 	  /     m.CatsId = data.CatsId; /     m.MenuThName = data.MenuThName;   /     m.MenuEngName = data.MenuEngName; /     m.DescMenu = data.DescMenu; 	 	  /     m.Price = data.Price; /     m.IsAvailable = data.IsAvailable; /     m.CreatedAt = DateTime.Now; 	 	  /     m.MenuImg = SaveImage(data.ImageFile);     if (m.MenuImg == null) /     { 	  /         m.MenuImg = data.MenuImg; | [HttpPost 	] 	 	  / public IActionResult AddMenu(MenuFormViewModel data) / { /     if (IsAdmin() == false) return GoLogin(); /   /     if (string.IsNullOrWhiteSpace(data.MenuThName) || data.Price == null || data.Price < 0)  /     { 	  /         ViewBag.Status = "กรุณากรอกช่อื เมนู	ไทย	และราคาใหถ้ ูกตอ้ ง ; /         LoadMenuFormData(); 	 	  /         ViewBag.IsEdit = false;         return View("MenuForm", data);     }  /   /     Menu m = new(); 	  /     m.CatsId = data.CatsId; /     m.MenuThName = data.MenuThName;   /     m.MenuEngName = data.MenuEngName; /     m.DescMenu = data.DescMenu; 	 	  /     m.Price = data.Price; /     m.IsAvailable = data.IsAvailable; /     m.CreatedAt = DateTime.Now; 	 	  /     m.MenuImg = SaveImage(data.ImageFile);     if (m.MenuImg == null) /     { 	  /         m.MenuImg = data.MenuImg;
+  	    } 	  /     _db.Add(m); /     _db.SaveChanges();  /   /     foreach (var r in CleanRecipe(data.Recipe))  / 	    { 	  /         MenuIngredient mi = new();         mi.MenusId = m.MenusId; 	          mi.IngId = r.IngId;         mi.QtyUsed = r.QtyUsed; /          _db.Add(mi);   /     } /     _db.SaveChanges(); /      return RedirectToAction("MenuList", new { Status = "เพมิ่ เมนู / }  |  + m.MenuThName + " ส ำเรจ็ }); 
+TABLE 71: 1x1
+  private 	   string? SaveImage(IFormFile? file) 	  	 	  / { /     if (file == null || file.Length == 0) /     { /         return null; /     } /     string ext = Path.GetExtension(file.FileName).ToLower(); /     if (ext != ".jpg" && ext != ".jpeg" && ext != ".png" && ext != ".webp" && ext != ".gif") /     {  	 	  /         return null; /     } /     if (file.Length > 5 * 1024 * 1024) /     { 	  /         return null; /     }  /   /     string folder = Path.Combine(_env.WebRootPath,  	"images" 	, "menus"); 	     Directory.CreateDirectory(folder); /     string name = Guid.NewGuid().ToString("N") + ext; /     using (var fs = new FileStream(Path.Combine(folder, name), FileMode.Create)) /     { 	         file.CopyTo(fs); /     } 	  /     return "/images/menus/" + name; } 
+TABLE 72: 2x1
+  [HttpPost 	] 	 	   / public IActionResult SaveCategory(Category data) / { /     if (IsAdmin() == false) return GoLogin();     if (string.IsNullOrWhiteSpace(data.CatThName)) /     { 	  /         return RedirectToAction("CategoryList", new { Error = "กรุณากรอกช่อื หมวดหมู่ });     }  /   /     if (data.CatsId == 0)  /     { 	  /         Category c = new(); /         c.CatThName = data.CatThName; 	   /         c.CatEngName = data.CatEngName; /         c.DescCat = data.DescCat; /         c.IsActive = true; 
+          _db.Add(c);  /     } 	  /     else     {  /         var c = (from x in _db.Categories where x.CatsId == data.CatsId select x).FirstOrDefault();  /         if (c == null) return RedirectToAction("CategoryList");         c.CatThName = data.CatThName;   /         c.CatEngName = data.CatEngName; /          c.DescCat = data.DescCat; 	 	  /     } /     _db.SaveChanges(); /     return RedirectToAction("CategoryList", new { Status = "บนั ทกึ หมวดหมู่เรยี บรอ้ ย }); / } 
+TABLE 73: 1x1
+  <form method="post" asp-controller="Admin" asp-action="@action" enctype="multipart/formdata"> 	 	  /     <input type="hidden" asp-for="MenusId" /> /     <div class="row g-3"> /         <div class="col-lg-7"> 	 	  /             <div class="card border-0 shadow-sm rounded-4 mb-3"> /                 <div class="card-header bg-white fw-bold">ขอ้ มูลเมนู</div> /                 <div class="card-body row g -3"> 	  /                     <div class="col-md-6"> /                         <label class="form-label small fw-semibold">ช่อื เมนู	ไทย </label> /                         <input asp-for="MenuThName" class="form-control" required />  /                     </div> 	  /                     <div class="col-md-6"> /                         <label class="form-label small fw-semibold">ช่อื เมนู	องั กฤษ </label>  /                         <input 	 asp-for="MenuEngName" 	 class="form-control" /> 	                     </div> /                     <div class="col-md-6"> /                         <label class="form-label small fw-semibold">หมวดหมู่</label> /                         <select name="CatsId" class="form-select" >  /                             <option value="">-- ไม่ระบุ </option> /                             @foreach (var c in cats)  /                             { 	 	 	                                 if (Model.CatsId == c.CatsId) /                                 { /                                     <option value="@c.CatsId" selected>@c.CatThName</option> /                                 } 	                                 else
+TABLE 74: 6x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  menus  | Cats_ID, Menu_ThName,  / Menu_EngName, DescMenu, Price,  / MenuImg, IsAvailable, CreatedAt  | SELECT / INSERT / UPDATE / DELETE 
+  menu_ingredients  | Menus_ID, Ing_ID, QtyUsed  | INSERT / DELETE สูตรอาหาร 
+  Table  | Column ที่ใช้  | การทำงาน 
+  categories  | Cat_ThName, Cat_EngName, DescCat,  / IsActive  | SELECT / INSERT / UPDATE 
+TABLE 75: 1x1
+  <form method="post" asp-controller="Admin" asp -action="SaveCategory">  /     <input type="hidden" asp-for="CatsId" /> /     <div class="mb-3"> 	  /         <label class="form-label small fw-semibold">ช่อื	ไทย </label> /         <input asp-for="CatThName" class="form-control" required />  /     </div> 	  /     <div class="mb-3"> /         <label class="form-label small fw-semibold">ช่อื	องั กฤษ </label>  /         <input asp-for="CatEngName" class="form-control" />     </div> 
+TABLE 76: 2x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  categories  | Cats_ID, Cat_ThName, Cat_EngName, DescCat  | SELECT / UPDATE 
+TABLE 77: 1x1
+  [HttpPost 	] 	 	 	 public IActionResult Restock(int id, decimal amount) / { /     if (IsAdmin() == false) return GoLogin(); /     var i = (from x in _db.Ingredients where x.IngId == id select x).FirstOrDefault();     if  (i == null || amount <= 0) 	  /     { /         return RedirectToAction("StockList"); /     } 	 	  /     i.Quantity = (i.Quantity ?? 0) + amount; /     i.LastRestocked = DateTime.Now; /     _db.SaveChanges(); 	     string message = "รบั เขา้ + i.IngThName + " +" + amount.ToString("N2") + " " + i.Unit /                      + " (คงเหลอื + (i.Quantity ?? 0).ToString("N2") + ")";     return RedirectToAction("StockList", new { Status = message });  / } 
+TABLE 78: 2x1
+  [HttpPost 	] 	 	  / public IActionResult SavePromotion(Promotion data) / { /     if (IsAdmin() == false) return GoLogin(); /   /     string code = (data.Code ?? "").Trim().ToUpper().Replace(" ", "");  /     Promotion? p = null;      if (data.PmtId != 0) /     { 	  /         p = (from x in _db.Promotions where x.PmtId == data.PmtId select x).FirstOrDefault();
+      } 	  /     if (p != null && IsBuiltInPromo(p.Code)) /     { 	  /         code = p.Code ?? ""; /     }  /   /     string error = "";     var sameCode = (from x in _db.Promotions where x.Code == code && x.PmtId != data.PmtId select x).FirstOrDefault();     if (code == "")  /     { 	  /         error = "กรุณากรอกโคด้ โปรโมชนั่ ; /     } 	  /     else if (string.IsNullOrWhiteSpace(data.Title)) /     { 	  /         error = "กรุณากรอกช่อื โปรโมชนั่ ; /     }  	 	  /     else if ((data.DiscountValue ?? 0) <= 0) /     { /         error = "มลู ค่าส่วนลดตอ้ งมากกวา่	; /     } 	  /     else if (data.DiscountType != "Amount" && data.DiscountValue > 100) /     { 	  /         error = "ส่วนลดแบบ	ตอ้ งไม่เกนิ	; /     } 	  /     else if (data.StartDate != null && data.EndDate != null && data.EndDate < data.StartDate) /     { 	         error = "วนั สน้ิ สุดตอ้ งหลงั วนั เรมิ่ ; /     } 	     else if (sameCode != null) /     { 	  /         error = "มโี คด้ + code + " อยู่แลว้ ;     }  /   /     if (error != "")  /     { 	 	 	 	  /         return RedirectToAction("PromotionList", new { Error = error }); /         ... /     _db.SaveChanges(); /     return RedirectToAction("PromotionList", new { Status = "บนั ทกึ โปรโมชนั่ + p.Title + " แลว้ }); / } 
+TABLE 79: 2x2
+  	[HttpPost 	] 	 	 	 	  / public IActionResult AddTable(string tableNum, int seats) / { /     if (IsAdmin() == false) return GoLogin();     tableNum = (tableNum ?? "").Trim();     if (tableNum == "") / 	    { 	  /         return RedirectToAction("TableList", new { Error = "กรุณากรอกหมายเลขโต๊ะ }); /     }  /     var same = (from t in _db.RestaurantTables where t.TableNum == tableNum select t).FirstOrDefault();     if (same != null)  / 	    { 	  /         return RedirectToAction("TableList", new { Error = "มโี ต๊ะ + tableNum + " อยู่แลว้ });     }  /   /     RestaurantTable table = new();     table.TableNum = tableNum; 	     table.Seats = seats;     if (seats < 1)  | 	[HttpPost 	] 	 	 	 	  / public IActionResult AddTable(string tableNum, int seats) / { /     if (IsAdmin() == false) return GoLogin();     tableNum = (tableNum ?? "").Trim();     if (tableNum == "") / 	    { 	  /         return RedirectToAction("TableList", new { Error = "กรุณากรอกหมายเลขโต๊ะ }); /     }  /     var same = (from t in _db.RestaurantTables where t.TableNum == tableNum select t).FirstOrDefault();     if (same != null)  / 	    { 	  /         return RedirectToAction("TableList", new { Error = "มโี ต๊ะ + tableNum + " อยู่แลว้ });     }  /   /     RestaurantTable table = new();     table.TableNum = tableNum; 	     table.Seats = seats;     if (seats < 1) 
+      { 	         table.Seats = 4; /     } 	 	 	  /     table.IsActive = true; /     _db.Add(table);     _db.SaveChanges(); /     return RedirectToAction("TableList", new { Status = "เพมิ่ โต๊ะ / }  |  + tableNum + " แลว้ }); 
+TABLE 80: 5x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  ingredients  | Ing_ThName, Ing_EngName, Quantity,  / Unit, MinimumThreshold, LastRestocked  | SELECT / UPDATE รับของเข้า 
+  menu_ingredients, menus  | Ing_ID, Menu_ThName  | SELECT เมนูที่ใช้วัตถุดิบ 
+  promotions  | Code, Title, DiscountType,  / DiscountValue, MinimumSpend,  / StartDate, EndDate, IsActive  | INSERT / UPDATE 
+  restaurant_tables  | TableNum, Seats, IsActive  | INSERT / UPDATE / DELETE 
+TABLE 81: 1x1
+  public 	 IActionResult AddStock() 	 	  / { /     if (IsAdmin() == false) return GoLogin(); /     Ingredient i = new(); /     i.Quantity = 0; 	 	  /     i.MinimumThreshold = 0;     return View("StockForm", i); } 
+TABLE 82: 1x1
+  [HttpPost 	] 	  	  / public IActionResult SaveStock(Ingredient data) / { /     if (IsAdmin() == false) return GoLogin(); /     if (string.IsNullOrWhiteSpace(data.IngThName)) /     { 	  /         return RedirectToAction("StockList", new { Error = "กรุณากรอกช่อื วตั ถุดบิ });     }  /   /     string 	 message; 	 	 	  /     if (data.IngId == 0) /     { /         Ingredient i = new(); /         i.IngThName = data.IngThName; /         i.IngEngName = data.IngEngName;   /         i.Quantity = data.Quantity ?? 0; /         i.Unit = data.Unit; 	 	 	 	  /         i.MinimumThreshold = data.MinimumThreshold ?? 0; /         i.LastRestocked = DateTime.Now;         _db.Add(i); /         message = "เพมิ่ วตั ถุดบิ + i.IngThName + " แลว้ ; /     } 	  /     else     {  /         var i = (from x in _db.Ingredients where x.IngId == data.IngId select x).FirstOrDefault();  /         if (i == null) return RedirectToAction("StockList");         i.IngThName = data.IngThName;    /         i.IngEngName = data.IngEngName; /         i.Quantity = data.Quantity ?? 0; /         i.Unit = data.Unit; 	  /         i.MinimumThreshold = data.MinimumThreshold ?? 0;         message = "แกไ้ ขวตั ถุดบิ + i.IngThName + " แลว้ ;  /     } 	 	  /     _db.SaveChanges(); /     return RedirectToAction("StockList", new { Status = message }); / } 
+TABLE 83: 1x1
+  <form method="post" asp-controller="Admin"  asp-action="SaveStock" class="row g-3">     <input type="hidden" asp-for="IngId" /> /     <div class="col-md-6"> 	  /         <label class="form-label small fw-semibold">ช่อื	ไทย </label> /         <input asp-for="IngThName" class="form-control" required />  /     </div> 	  /     <div class="col-md-6"> /         <label class="form-label small fw-semibold">ช่อื	องั กฤษ </label>  /         <input 	 asp-for="IngEngName" 	 class="form-control" /> 	     </div> /     <div class="col-md-4"> /         <label class="form-label small fw-semibold">คงเหลอื</label> /         <input 	 asp-for="Quantity" 	 type="number" step="0.01" min= "0" class="form-control" />  /     </div> /     <div class="col-md-4"> /         <label class="form-label small fw-semibold">หน่วย</label> /         <input asp-for="Unit" class="form-control" placeholder="กรมั	ชน้ิ	ลูก />  /     </div> 	 	  /     <div class="col-md-4"> /         <label class="form-label small fw-semibold">ขนั้ ต่ำ แจง้ เตอื น</label>
+TABLE 84: 2x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  ingredients  | Ing_ID, Ing_ThName, Ing_EngName,  / Quantity, Unit, MinimumThreshold,  / LastRestocked  | SELECT / INSERT / UPDATE 
+TABLE 85: 1x1
+  public 	 IActionResult UserList(string? Status)   / { /     if (IsAdmin() == false) return GoLogin(); /   /     var users = (from u in _db.Users select u).ToList(); 	     var viewModel = new List<UserViewModel>();     int admins = 0;   	  /     int chefs = 0;     int cashiers = 0;     foreach (var u in users) /     { 	 	 	  /         UserViewModel vm = new();         vm.Id = u.UsersId; /         vm.FirstName = u.FirstName ?? "";         vm.LastName = u.LastName ?? "";          vm.NickName = u.NickName ?? "";         vm.Email = u.Email ?? "";          vm.Phone = u.Phone ?? ""; /         if  (u.BirthDate != null) 	  /         { /             vm.BirthDate = u.BirthDate.Value.ToDateTime(TimeOnly.MinValue); /         } 	 	         vm.Role = u.Role ?? ""; /         vm.IsActive = u.IsActive != false;         vm.Password = u.Password ?? ""; 	         vm.CreatedAt = u.CreatedAt ?? DateTime.Now;         viewModel.Add(vm);  /   /         if (u.Role == "Admin") admins = admins + 1;         if  (u.Role == "Chef")  chefs = chefs + 1;         ... /     ViewBag.Status = Status;      return View(viewModel); }
+TABLE 86: 1x1
+      if  (ModelState.IsValid)  /     { /         var checkEmail = (from u in _db.Users where u.Email == model.Email select  / u).FirstOrDefault(); 	 	 	  /         if (checkEmail != null) /         { /             ViewBag.Status = "Email น้มี ใี นระบบแลว้ ; /             return View(model);  /         }  /   /         User newUser = new(); 	         newUser.FirstName = model.FirstName;         newUser.LastName = model.LastName;          newUser.NickName = model.NickName;         newUser.Email = model.Email;           newUser.Phone = model.Phone;         if (model.BirthDate != null) /         { 	  /             newUser.BirthDate = DateOnly.FromDateTime(model.BirthDate.Value); /         } 	 	  /         newUser.Role = model.Role ?? "Customer";         newUser.IsActive = true;         newUser.Password = model.Password;         newUser.CreatedAt = DateTime.Now;  /   /         _db.Add(newUser);   /         _db.SaveChanges(); /         return RedirectToAction("UserList", new { Status = "เพมิ่ ผใู้ ช้ + model.FirstName + " " + model.LastName + " ส ำเรจ็ });  /     } 	  /     return View(model); } 
+TABLE 87: 1x1
+  [HttpPost 	] 	 	  / public IActionResult EditUser(User user) / { /     if (IsAdmin() == false) return GoLogin(); /     var userInDb = (from u in _db.Users where u.UsersId == user.UsersId select  / u).FirstOrDefault(); 	  /     if (userInDb == null) return RedirectToAction("UserList"); /   /     userInDb.FirstName = user.FirstName;       userInDb.LastName = user.LastName;     userInDb.NickName = user.NickName;     userInDb.Email = user.Email;  	     userInDb.Phone = user.Phone;     userInDb.BirthDate = user.BirthDate;     userInDb.Role = user.Role; 	  /     userInDb.Password = user.Password; /   /     _db.SaveChanges(); 	  /     return RedirectToAction("UserList", new { Status = "แกไ้ ขขอ้ มูลเรยี บรอ้ ยแลว้ }); / } 
+TABLE 88: 3x3
+  Table  | Column ที่ใช้  | การทำงาน 
+  users  | Users_ID, FirstName, LastName,  / NickName, Email, Phone, BirthDate, Role,  / IsActive, CreatedAt  | SELECT รายชื่อผู้ใช้ 
+  users  | ทุกคอลัมน์ข้างต้น และ Password  | INSERT / UPDATE / DELETE 
+MEDIA word/media/image3.jpg, word/media/image4.jpg, word/media/image5.jpg, word/media/image6.jpg, word/media/image7.jpg, word/media/image8.jpg, word/media/image10.jpg, word/media/image11.jpg, word/media/image12.jpg, word/media/image13.jpg, word/media/image14.jpg, word/media/image15.jpg, word/media/image16.jpg, word/media/image17.jpg, word/media/image18.jpg, word/media/image19.jpg, word/media/image20.jpg, word/media/image21.jpg, word/media/image22.jpg, word/media/image23.jpg, word/media/image9.jpg, word/media/image24.jpg, word/media/image25.jpeg, word/media/image26.jpg, word/media/image27.jpeg, word/media/image28.jpg, word/media/image29.jpeg, word/media/image30.png, word/media/image31.png, word/media/image32.jpg, word/media/image33.jpeg, word/media/image34.jpg, word/media/image35.jpeg, word/media/image36.jpg, word/media/image37.jpeg, word/media/image38.jpg, word/media/image39.jpg, word/media/image40.jpeg, word/media/image41.jpeg, word/media/image42.jpg, word/media/image43.jpeg, word/media/image44.jpg, word/media/image45.jpg, word/media/image46.jpeg, word/media/image47.jpeg, word/media/image48.jpg, word/media/image49.jpg, word/media/image50.jpeg, word/media/image51.jpeg, word/media/image52.jpg, word/media/image53.jpeg, word/media/image54.jpg, word/media/image55.jpg, word/media/image56.jpeg, word/media/image57.jpeg, word/media/image58.jpg, word/media/image59.jpeg, word/media/image60.jpg, word/media/image61.jpg, word/media/image62.jpeg, word/media/image63.jpeg, word/media/image64.jpg, word/media/image65.jpg, word/media/image66.jpeg, word/media/image67.jpeg, word/media/image68.jpg, word/media/image69.jpeg, word/media/image70.jpg, word/media/image71.jpeg, word/media/image72.jpg, word/media/image73.jpg, word/media/image74.jpeg, word/media/image75.jpeg, word/media/image76.jpg, word/media/image78.jpg, word/media/image79.jpeg, word/media/image80.jpg, word/media/image81.jpg, word/media/image82.jpeg, word/media/image83.jpeg, word/media/image84.jpg, word/media/image85.jpeg, word/media/image86.jpg, word/media/image87.jpeg, word/media/image88.jpg, word/media/image89.jpg, word/media/image90.jpeg, word/media/image91.jpeg, word/media/image77.jpeg, word/media/image93.jpg, word/media/image94.jpeg, word/media/image95.jpeg, word/media/image96.jpg, word/media/image97.jpeg, word/media/image1.jpg, word/media/image2.jpg, word/media/image92.jpg
